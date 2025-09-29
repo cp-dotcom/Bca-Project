@@ -1,0 +1,434 @@
+{#{% extends 'admin/index.html' %}#}
+{#{% block body %}#}
+{#<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">#}
+{#<html xmlns="http://www.w3.org/1999/xhtml">#}
+{#<head>#}
+{#<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />#}
+{#<title>Untitled Document</title>#}
+{#</head>#}
+{##}
+{#<body>#}
+{#<form id="form1" name="form1" method="post" action="">#}
+{##}
+{#  <table width="297" height="126" border="1">#}
+{#  <tr>#}
+{#      <td><a href="/admin_emergency_rescue_team_add#a">Add new</a> </td>#}
+{#      <td></td>#}
+{#      <td></td>#}
+{#  </tr>#}
+{#    <tr>#}
+{#      <td>name</td>#}
+{#      <td>email</td>#}
+{#      <td>phone</td>#}
+{#      <td>place</td>#}
+{#      <td>latitude</td>#}
+{#      <td>longitude</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#    </tr>#}
+{#      {% for i in val %}#}
+{#    <tr>#}
+{#      <td>{{ i.name }}</td>#}
+{#      <td>&nbsp;{{ i.email }}</td>#}
+{#      <td>&nbsp;{{ i.phone }}</td>#}
+{#      <td>&nbsp;{{ i.place }}</td>#}
+{#      <td>&nbsp;{{ i.latitude }}</td>#}
+{#      <td>{{ i.longitude }}&nbsp;</td>#}
+{#      <td><a href="/admin_emergency_rescue_team_edit/{{ i.id }}#a">edit</a></td>#}
+{#      <td><a href="/admin_delete_emergency_rescue_team/{{ i.id }}#a">delete</a></td>#}
+{#        {% endfor %}#}
+{#    </tr>#}
+{#  </table>#}
+{#</form>#}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+
+
+
+
+
+{#{% extends 'admin/index1.html' %}#}
+{#{% block body %}#}
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#    <meta charset="UTF-8">#}
+{#    <meta name="viewport" content="width=device-width, initial-scale=1.0">#}
+{#    <title>Emergency Rescue Team</title>#}
+{#    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">#}
+{#    <style>#}
+{#        body {#}
+{#            background-color: #f8f9fa;#}
+{#        }#}
+{#        .table th, .table td {#}
+{#            vertical-align: middle;#}
+{#        }#}
+{#        .table-container {#}
+{#            margin-top: 30px;#}
+{#        }#}
+{#        .table-bordered td, .table-bordered th {#}
+{#            border: 1px solid #dee2e6;#}
+{#        }#}
+{#        .table-dark {#}
+{#            background-color: #343a40;#}
+{#            color: white;#}
+{#        }#}
+{#        .table-responsive {#}
+{#            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);#}
+{#            border-radius: 8px;#}
+{#            overflow: show;#}
+{#        }#}
+{#        .btn-custom {#}
+{#            border-radius: 50px;#}
+{#            padding: 10px 20px;#}
+{#            font-weight: 600;#}
+{#        }#}
+{#    </style>#}
+{#</head>#}
+{#<body>#}
+{#    <div class="container my-5">#}
+{#        <h1 class="text-center mb-4 text-primary">Emergency Rescue Team</h1>#}
+{##}
+{#        <!-- Button to add new entry -->#}
+{#        <div class="mb-4 text-end">#}
+{#            <a href="/admin_emergency_rescue_team_add#a" class="btn btn-success">#}
+{#            <i class="fa fa-plus"></i> Add New Member#}
+{##}
+{#        </a>#}
+{##}
+{#        </div>#}
+{##}
+{#        <!-- Table to display rescue team details -->#}
+{#        <div class="table-container">#}
+{#            <div class="table-responsive">#}
+{#                <table class="table table-bordered table-striped">#}
+{#                    <thead class="table-dark">#}
+{#                        <tr>#}
+{#                            <th>Name</th>#}
+{#                            <th>Email</th>#}
+{#                            <th>Phone</th>#}
+{#                            <th>Place</th>#}
+{#                            <th>Latitude</th>#}
+{#                            <th>Longitude</th>#}
+{#                            <th>Edit</th>#}
+{#                            <th>Delete</th>#}
+{#                        </tr>#}
+{#                    </thead>#}
+{#                    <tbody>#}
+{#                        {% for i in val %}#}
+{#                        <tr>#}
+{#                            <td>{{ i.name }}</td>#}
+{#                            <td>{{ i.email }}</td>#}
+{#                            <td>{{ i.phone }}</td>#}
+{#                            <td>{{ i.place }}</td>#}
+{#                            <td>{{ i.latitude }}</td>#}
+{#                            <td>{{ i.longitude }}</td>#}
+{#                            <td>#}
+{#                                <a href="/admin_emergency_rescue_team_edit/{{ i.id }}#a" class="btn btn-sm btn-warning">#}
+{#                            <i class="fa fa-edit"></i> Edit#}
+{#                        </a>#}
+{#                    </td>#}
+{#                    <td class="text-center action-btns">#}
+{#                        <a href="/admin_delete_emergency_rescue_team/{{ i.id }}#a" class="btn btn-sm btn-danger">#}
+{#                            <i class="fa fa-trash"></i> Delete#}
+{#                        </a>#}
+{#                            </td>#}
+{#                        </tr>#}
+{#                        {% endfor %}#}
+{#                    </tbody>#}
+{#                </table>#}
+{#            </div>#}
+{#        </div>#}
+{#    </div>#}
+{##}
+{#    <!-- Bootstrap JS bundle for functionality like modals, tooltips, etc. -->#}
+{#    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>#}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+{##}
+
+
+{#{% extends 'admin/index1.html' %}#}
+{#{% block body %}#}
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#    <meta charset="UTF-8">#}
+{#    <meta name="viewport" content="width=device-width, initial-scale=1.0">#}
+{#    <title>Emergency Rescue Team</title>#}
+{#    <!-- Bootstrap CSS -->#}
+{##}
+{#    <style>#}
+{#        body {#}
+{#            background-color: #f8f9fa;#}
+{#        }#}
+{#        .table th, .table td {#}
+{#            vertical-align: middle;#}
+{#        }#}
+{#        .table-container {#}
+{#            margin-top: 30px;#}
+{#        }#}
+{#        .table-bordered td, .table-bordered th {#}
+{#            border: 1px solid #dee2e6;#}
+{#        }#}
+{#        .table-dark {#}
+{#            background-color: #343a40;#}
+{#            color: white;#}
+{#        }#}
+{#        .table-responsive {#}
+{#            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);#}
+{#            border-radius: 8px;#}
+{#            overflow: auto;#}
+{#        }#}
+{#        .btn-custom {#}
+{#            border-radius: 50px;#}
+{#            padding: 10px 20px;#}
+{#            font-weight: 600;#}
+{#        }#}
+{#    </style>#}
+{#</head>#}
+{#<body>#}
+{#    <div class="container my-5">#}
+{#        <h1 class="text-center mb-4 text-primary">Emergency Rescue Team</h1>#}
+{##}
+{#        <!-- Button to add new entry -->#}
+{#        <div class="mb-4 text-end">#}
+{#            <a href="/admin_emergency_rescue_team_add#a" class="btn btn-success">#}
+{#                <i class="fa fa-plus"></i> Add New Member#}
+{#            </a>#}
+{#        </div>#}
+{##}
+{#        <!-- Table to display rescue team details -->#}
+{#        <div class="table-container">#}
+{#            <div class="table-responsive">#}
+{#                <table class="table table-bordered table-striped">#}
+{#                    <thead class="table-dark">#}
+{#                        <tr>#}
+{#                            <th>Name</th>#}
+{#                            <th>Email</th>#}
+{#                            <th>Phone</th>#}
+{#                            <th>Place</th>#}
+{#                            <th>Latitude</th>#}
+{#                            <th>Longitude</th>#}
+{#                            <th>Edit</th>#}
+{#                            <th>Delete</th>#}
+{#                        </tr>#}
+{#                    </thead>#}
+{#                    <tbody>#}
+{#                        {% for i in val %}#}
+{#                        <tr>#}
+{#                            <td>{{ i.name }}</td>#}
+{#                            <td>{{ i.email }}</td>#}
+{#                            <td>{{ i.phone }}</td>#}
+{#                            <td>{{ i.place }}</td>#}
+{#                            <td>{{ i.latitude }}</td>#}
+{#                            <td>{{ i.longitude }}</td>#}
+{#                            <td>#}
+{#                                <a href="/admin_emergency_rescue_team_edit/{{ i.id }}#a" class="btn btn-sm btn-warning">#}
+{#                                    <i class="fa fa-edit"></i> Edit#}
+{#                                </a>#}
+{#                            </td>#}
+{#                            <td class="text-center">#}
+{#                                <a href="/admin_delete_emergency_rescue_team/{{ i.id }}#a" class="btn btn-sm btn-danger">#}
+{#                                    <i class="fa fa-trash"></i> Delete#}
+{#                                </a>#}
+{#                            </td>#}
+{#                        </tr>#}
+{#                        {% endfor %}#}
+{#                    </tbody>#}
+{#                </table>#}
+{#            </div>#}
+{#        </div>#}
+{#    </div>#}
+{##}
+{#    <!-- Bootstrap JS bundle for functionality like modals, tooltips, etc. -->#}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+{##}
+
+
+
+{% extends 'admin/index1.html' %}
+{% block body %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Rescue Team</title>
+    <style>
+        /* General Styles */
+{#        body {#}
+{#            font-family: Arial, sans-serif;#}
+{#            background-color: #f8f9fa;#}
+{#            margin: 0;#}
+{#            padding: 0;#}
+{#        }#}
+
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 28px;
+            color: black;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Button Styles */
+        .btn {
+      display: inline-block;
+      font-size: 0.9rem;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 20px;
+      color: white;
+      text-decoration: none;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+        .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-warning {
+      background-color: #ffc107;
+      color: #212529;
+    }
+
+    .btn-warning:hover {
+      background-color: #e0a800;
+    }
+
+    .btn-danger {
+      background-color: #dc3545;
+    }
+
+    .btn-danger:hover {
+      background-color: #c82333;
+        color: white;
+    }
+
+    .btn-success {
+      background-color: #85a783;
+    }
+
+    .btn-success:hover {
+      background-color: #218838;
+        color: white;
+    }
+
+    .btn-custom {
+      padding: 12px 25px;
+      font-size: 1rem;
+      margin-top: 20px;
+    }
+
+        /* Table Styles */
+        .table-container {
+            margin-top: 20px;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        table th,
+        table td {
+            text-align: center;
+            padding: 12px;
+            border: 1px solid #dee2e6;
+        }
+
+        table th {
+            background-color: #343a40;
+            color: #ffffff;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        table tr:hover {
+            background-color: #e9ecef;
+        }
+
+        table td a {
+            text-decoration: none;
+        }
+
+        .text-end {
+            text-align: right;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Emergency Rescue Team</h1>
+
+        <!-- Add New Member Button -->
+        <div class="mb-4 text-end">
+            <a href="/admin_emergency_rescue_team_add#a" class="btn btn-success">
+                <i class="fa fa-plus"></i> Add New Member
+            </a>
+        </div>
+
+        <!-- Table to display rescue team details -->
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Place</th>
+                        <th>Latitude</th>
+                        <th>Longitude</th>
+                        <th>Edit</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for i in val %}
+                    <tr>
+                        <td>{{ i.name }}</td>
+                        <td>{{ i.email }}</td>
+                        <td>{{ i.phone }}</td>
+                        <td>{{ i.place }}</td>
+                        <td>{{ i.latitude }}</td>
+                        <td>{{ i.longitude }}</td>
+                        <td>
+                            <a href="/admin_emergency_rescue_team_edit/{{ i.id }}#a" class="btn btn-warning">
+                                Edit
+                            </a>
+                        </td>
+                        <td>
+                            <a href="/admin_delete_emergency_rescue_team/{{ i.id }}#a" class="btn btn-danger">
+                                Delete
+                            </a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>
+{% endblock %}

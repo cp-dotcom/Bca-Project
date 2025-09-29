@@ -1,0 +1,226 @@
+{#{% extends 'admin/index1.html' %}#}
+{##}
+{#{% block body %}#}
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{##}
+{#<head>#}
+{#    <meta charset="UTF-8">#}
+{#    <meta name="viewport" content="width=device-width, initial-scale=1.0">#}
+{#    <title>Manage Departments</title>#}
+{#</head>#}
+{##}
+{#<body>#}
+{#    <div class="container my-5">#}
+{#        <h1 class="text-center mb-4 text-primary">Manage Departments</h1>#}
+{#        <div class="table-responsive shadow-sm rounded">#}
+{#            <form id="form1" name="form1" method="post" action="">#}
+{#                <table class="table table-bordered table-hover">#}
+{#                    <thead class="table-dark">#}
+{#                        <tr>#}
+{#                            <th scope="col">#</th>#}
+{#                            <th scope="col">Department</th>#}
+{#                            <th scope="col">Actions</th>#}
+{#                        </tr>#}
+{#                    </thead>#}
+{#                    <tbody>#}
+{#                        {% for i in val %}#}
+{#                        <tr>#}
+{#                            <td>{{ forloop.counter }}</td>#}
+{#                            <td>{{ i.name }}</td>#}
+{#                            <td>#}
+{#                                <a href="/managedepartment_delete/{{ i.id }}#a" class="btn btn-danger btn-sm">#}
+{#                                    <i class="fa fa-trash"></i> Delete#}
+{#                                </a>#}
+{#                            </td>#}
+{#                        </tr>#}
+{#                        {% endfor %}#}
+{#                        <tr>#}
+{#                            <td colspan="3" class="text-center">#}
+{#                                <a href="/admin_add_department#a" class="btn btn-success">#}
+{#                                    <i class="fa fa-plus"></i> Add New Department#}
+{#                                </a>#}
+{#                            </td>#}
+{#                        </tr>#}
+{#                    </tbody>#}
+{#                </table>#}
+{#            </form>#}
+{#        </div>#}
+{#    </div>#}
+{##}
+{#</body>#}
+{##}
+{#</html>#}
+{#{% endblock %}#}
+
+
+{% extends 'admin/index1.html' %}
+
+{% block body %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Departments</title>
+    <style>
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            position: relative; /* Added this to make positioning relative for the button */
+        }
+
+        h1 {
+            font-size: 28px;
+            color: black;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            font-size: 0.9rem;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 20px;
+            color: white;
+            text-decoration: none;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-warning {
+            background-color: #ffc107;
+            color: #212529;
+        }
+
+        .btn-warning:hover {
+            background-color: #e0a800;
+        }
+
+        .btn-danger {
+            background-color: #dc3545;
+        }
+
+        .btn-danger:hover {
+            background-color: #c82333;
+            color: white;
+        }
+
+        .btn-success {
+            background-color: #85a783;
+        }
+
+        .btn-success:hover {
+            background-color: #218838;
+            color: white;
+        }
+
+        .btn-custom {
+            padding: 12px 25px;
+            font-size: 1rem;
+            margin-top: 20px;
+        }
+
+        /* Table Styles */
+        .table-container {
+            margin-top: 20px;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        table th,
+        table td {
+            text-align: center;
+            padding: 12px;
+            border: 1px solid #dee2e6;
+        }
+
+        table th {
+            background-color: #343a40;
+            color: #ffffff;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        table tr:hover {
+            background-color: #e9ecef;
+        }
+
+        table td a {
+            text-decoration: none;
+        }
+
+        .text-end {
+            text-align: right;
+        }
+
+        /* New CSS to align the 'Add New Department' button to the top-right */
+        .add-new-btn {
+            position: absolute;
+            top: 20px; /* Adjust as needed */
+            right: 20px; /* Adjust as needed */
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Manage Departments</h1>
+
+        <!-- Add New Department button positioned at the top-right -->
+        <div class="add-new-btn">
+            <a href="/admin_add_department#a" class="btn btn-success">
+                Add New Department
+            </a>
+        </div>
+
+        <form id="form1" name="form1" method="post" action="">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Department</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for i in val %}
+                        <tr>
+                            <td>{{ forloop.counter }}</td>
+                            <td>{{ i.name }}</td>
+                            <td>
+                                <a href="/managedepartment_delete/{{ i.id }}#a" class="btn btn-danger">
+                                    Delete
+                                </a>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
+{% endblock %}

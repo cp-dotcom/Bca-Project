@@ -1,0 +1,299 @@
+{##}
+{##}
+{#{% extends 'admin/index1.html' %}#}
+{##}
+{#{% block body %}#}
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{##}
+{#<head>#}
+{#  <meta charset="UTF-8">#}
+{#  <meta name="viewport" content="width=device-width, initial-scale=1.0">#}
+{#  <title>Emergency Numbers</title>#}
+{##}
+{#  <!-- Bootstrap CSS -->#}
+{##}
+{#  <style>#}
+{#    body {#}
+{#      background-color: #f8f9fa;#}
+{#    }#}
+{##}
+{#    .table-container {#}
+{#      margin-top: 30px;#}
+{#    }#}
+{##}
+{#    .table-bordered td,#}
+{#    .table-bordered th {#}
+{#      border: 1px solid #dee2e6;#}
+{#    }#}
+{##}
+{#    .table-dark {#}
+{#      background-color: #343a40;#}
+{#      color: white;#}
+{#    }#}
+{##}
+{#    .table-responsive {#}
+{#      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);#}
+{#      border-radius: 8px;#}
+{#      overflow: hidden;#}
+{#    }#}
+{##}
+{#    .btn-custom {#}
+{#      border-radius: 50px;#}
+{#      padding: 10px 20px;#}
+{#      font-weight: 600;#}
+{#    }#}
+{#  </style>#}
+{#</head>#}
+{##}
+{#<body>#}
+{#  <div class="container my-5">#}
+{#    <h1 class="text-center mb-4 text-primary">Emergency Numbers</h1>#}
+{##}
+{#    <div class="table-responsive">#}
+{#      <form id="form1" name="form1" method="post" action="">#}
+{#        <table class="table table-bordered table-striped">#}
+{#          <thead class="table-dark">#}
+{#            <tr>#}
+{#              <th>Number</th>#}
+{#              <th>Place</th>#}
+{#              <th>Name</th>#}
+{#              <th>Edit</th>#}
+{#              <th>Delete</th>#}
+{#            </tr>#}
+{#          </thead>#}
+{#          <tbody>#}
+{#            {% for i in data %}#}
+{#            <tr>#}
+{#              <td>{{ i.number }}</td>#}
+{#              <td>{{ i.place }}</td>#}
+{#              <td>{{ i.name }}</td>#}
+{#              <td>#}
+{#                <a href="/edit_admin_emergency_number_view/{{ i.id }}#a" class="btn btn-warning btn-sm">#}
+{#                  <i class="fa fa-edit"></i> Edit#}
+{#                </a>#}
+{#              </td>#}
+{#              <td>#}
+{#                <a href="/admin_emergency_number_view_delete/{{ i.id }}#a" class="btn btn-danger btn-sm">#}
+{#                  <i class="fa fa-trash"></i> Delete#}
+{#                </a>#}
+{#              </td>#}
+{#            </tr>#}
+{#            {% endfor %}#}
+{#          </tbody>#}
+{#        </table>#}
+{#      </form>#}
+{#    </div>#}
+{##}
+{#    <div class="text-center mt-4">#}
+{#      <a href="/admin_emergency_number_add#a" class="btn btn-success btn-custom">#}
+{#        <i class="fa fa-plus"></i> Add New#}
+{#      </a>#}
+{#    </div>#}
+{#  </div>#}
+{##}
+{#  <!-- Bootstrap JS -->#}
+{#</body>#}
+{##}
+{#</html>#}
+{#{% endblock %}#}
+
+
+
+{% extends 'admin/index1.html' %}
+
+{% block body %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergency Numbers</title>
+
+  <style>
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      font-size: 2.5rem; /* Adjusted font size */
+      color: black;
+      text-align: center;
+      margin-bottom: 5px; /* Reduced margin to bring the table closer */
+    }
+
+    .table-responsive {
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      margin-top: 5px; /* Adds space between the title and the table */
+    }
+
+    .table {
+      width: 100%;
+      margin-bottom: 0;
+      border-collapse: collapse;
+    }
+
+    .table th,
+    .table td {
+      text-align: center;
+      padding: 15px;
+      font-size: 0.95rem;
+    }
+
+    .table thead th {
+      background-color: #343a40;
+      color: #ffffff;
+      font-weight: bold;
+    }
+
+    .table tbody tr:nth-child(odd) {
+      background-color: #f8f9fa;
+    }
+
+    .table tbody tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+
+    .table tbody tr:hover {
+      background-color: #e9ecef;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn {
+      display: inline-block;
+      font-size: 0.9rem;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 20px;
+      color: white;
+      text-decoration: none;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-warning {
+      background-color: #ffc107;
+      color: #212529;
+    }
+
+    .btn-warning:hover {
+      background-color: #e0a800;
+    }
+
+    .btn-danger {
+      background-color: #dc3545;
+    }
+
+    .btn-danger:hover {
+      background-color: #c82333;
+      color: white;
+    }
+
+    .btn-success {
+      background-color: #85a783;
+      color: white;
+    }
+
+    .btn-success:hover {
+      background-color: #218838;
+      color: white;
+    }
+
+    .btn-custom {
+      padding: 12px 25px;
+      font-size: 1rem;
+      margin-top: 20px;
+    }
+
+    /* New CSS for right alignment of the button */
+    .add-new-btn {
+      text-align: right;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      .table th,
+      .table td {
+        font-size: 0.85rem;
+        padding: 10px;
+      }
+
+      .btn {
+        font-size: 0.85rem;
+        padding: 6px 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Emergency Numbers</h1>
+
+    <!-- Add New Button - Positioned Top Right -->
+    <div class="add-new-btn">
+      <a href="/admin_emergency_number_add#a" class="btn btn-success btn-custom">
+        Add New
+      </a>
+    </div>
+
+    <div class="table-responsive">
+      <form id="form1" name="form1" method="post" action="">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th>Number</th>
+              <th>Place</th>
+              <th>Name</th>
+              <th>Edit</th>
+              <th>Delete</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for i in data %}
+            <tr>
+              <td>{{ i.number }}</td>
+              <td>{{ i.place }}</td>
+              <td>{{ i.name }}</td>
+              <td>
+                <a href="/edit_admin_emergency_number_view/{{ i.id }}#a" class="btn btn-warning">
+                  Edit
+                </a>
+              </td>
+              <td>
+                <a href="/admin_emergency_number_view_delete/{{ i.id }}#a" class="btn btn-danger">
+                  Delete
+                </a>
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>
+{% endblock %}
+

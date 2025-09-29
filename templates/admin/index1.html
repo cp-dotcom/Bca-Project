@@ -1,0 +1,1784 @@
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{##}
+{#    <!-- Basic Page Needs#}
+{#    ================================================== -->#}
+{#    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">#}
+{#    <meta http-equiv="X-UA-Compatible" content="IE=edge">#}
+{##}
+{#    <title>QUICK FIX SORTER</title>#}
+{##}
+{#    <meta name="description" content="">#}
+{#    <meta name="author" content="">#}
+{#    <meta name="keywords" content="">#}
+{##}
+{#    <!-- Mobile Specific Metas#}
+{#    ================================================== -->#}
+{#    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0">#}
+{#    <meta name="apple-mobile-web-app-capable" content="yes">#}
+{##}
+{#    <!-- Fonts -->#}
+{#    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,300i,400,600,700" rel="stylesheet">#}
+{#    <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.4.0/css/font-awesome.min.css">#}
+{##}
+{#    <!-- Favicon#}
+{#    ================================================== -->#}
+{#    <link rel="apple-touch-icon" sizes="180x180" href="../../static/admin/assets/img/apple-touch-icon.png">#}
+{#    <link rel="icon" type="image/png" sizes="16x16" href="../../static/admin/assets/img/favicon.png">#}
+{##}
+{#    <!-- Stylesheets#}
+{#    ================================================== -->#}
+{#    <!-- Bootstrap core CSS -->#}
+{#    <link href="../../static/admin/assets/css/bootstrap.min.css" rel="stylesheet">#}
+{##}
+{#    <!-- Custom styles for this template -->#}
+{#    <link href="../../static/admin/assets/css/style.css" rel="stylesheet">#}
+{#    <link href="../../static/admin/assets/css/responsive.css" rel="stylesheet">#}
+{##}
+{#    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->#}
+{#    <!--[if lt IE 9]>#}
+{#    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>#}
+{#    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>#}
+{#    <![endif]-->#}
+{##}
+{#</head>#}
+{#<body>#}
+{##}
+{#    <header id="masthead" class="site-header">#}
+{#        <nav id="primary-navigation" class="site-navigation">#}
+{#            <div class="container">#}
+{##}
+{#                <div class="navbar-header">#}
+{##}
+{#                    <a class="site-title"><span>QUICK FIX</span>SORTER</a>#}
+{##}
+{#                </div><!-- /.navbar-header -->#}
+{##}
+{#                <div class="collapse navbar-collapse" id="agency-navbar-collapse">#}
+{##}
+{#                    <ul class="nav navbar-nav navbar-right">#}
+{##}
+{#                        <li class="active"><a href="index.html" data-toggle="dropdown">Home</a></li>#}
+{##}
+{#                        <li><a href="../managedepartment#a">Department</a></li>#}
+{#                        <li><a href="../admin_emergency_rescue_team_view#a">Rescue</a></li>#}
+{#                        <li><a href="../admin_emergency_number_view#a">Emergency</a></li>#}
+{#                        <li><a href="../admin_view_emergency_alert#a">Alert</a></li>#}
+{#                        <li><a href="../admin_officer_view#a">Officer</a></li>#}
+{#                         <li class="dropdown"><a href="#" class="dropdown-toggle" data-toggle="dropdown">Pages<i class="fa fa-caret-down hidden-xs" aria-hidden="true"></i></a>#}
+{##}
+{#                            <ul class="dropdown-menu" role="menu" aria-labelledby="menu1">#}
+{#                              <li><a href="/admin_user#a"> User</a></li>#}
+{#                              <li><a href="/admin_feedback#a"> Feedback</a></li>#}
+{#                              <li><a href="/admin_officer_complaint#a"> Complaints</a></li>#}
+{#                              <li><a href="/admin_view_complaint#a"> public Complaints</a></li>#}
+{#                              <li><a href="//"> Logout</a></li>#}
+{##}
+{#                            </ul>#}
+{##}
+{#                        </li>#}
+{##}
+{#                    </ul>#}
+{##}
+{#                </div>#}
+{##}
+{#            </div>#}
+{#        </nav><!-- /.site-navigation -->#}
+{#    </header><!-- /#mastheaed -->#}
+{##}
+{#    <div id="hero" class="hero overlay">#}
+{#        <div class="hero-content">#}
+{#            <div class="hero-text">#}
+{#                <h1>Your problems will be solved here...</h1>#}
+{#                <p>Your clients on the internet. Learn how to receive them.</p>#}
+{#                <a href="#" class="btn btn-border">Learn more</a>#}
+{#            </div><!-- /.hero-text -->#}
+{#        </div><!-- /.hero-content -->#}
+{#    </div><!-- /.hero -->#}
+{##}
+{#    <main id="main" class="site-main">#}
+{##}
+{#        <section class="site-section section-features" id="a">#}
+{#            {% block body %}#}
+{#            {% endblock %}#}
+{##}
+{#            <div class="container">#}
+{#                <div class="row">#}
+{#                    <div class="col-sm-5">#}
+{#                        <h2>Responsive web design</h2>#}
+{#                        <p>Responsive Web design is the approach that suggests that design and development should respond to the user's behavior and environment based on screen size, platform and orientation. The practice consists of a mix of flexible grids and layouts, images and an intelligent use of CSS media queries</p>#}
+{#                    </div>#}
+{#                    <div class="col-sm-7 hidden-xs">#}
+{#                        <img src="../../static/admin/assets/img/ipad-pro.png" alt="">#}
+{#                    </div>#}
+{#                </div>#}
+{#            </div>#}
+{#        </section><!-- /.section-features -->#}
+{##}
+{#        <section class="site-section section-services gray-bg text-center">#}
+{#            <div class="container">#}
+{#                <h2 class="heading-separator">Our Services</h2>#}
+{#                <p class="subheading-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>#}
+{#                <div class="row">#}
+{#                    <div class="col-md-3 col-xs-6">#}
+{#                        <div class="service">#}
+{#                            <img src="../../static/admin/assets/img/anchor.svg" alt="">#}
+{#                            <h3 class="service-title">Branding</h3>#}
+{#                            <p class="service-info"> Learn why your brand is a valuable component when it comes to your marketing communication and why you don't want to be without one.</p>#}
+{#                        </div><!-- /.service -->#}
+{#                    </div>#}
+{#                    <div class="col-md-3 col-xs-6">#}
+{#                        <div class="service">#}
+{#                            <img src="../../static/admin/assets/img/bycicle.svg" alt="">#}
+{#                            <h3 class="service-title">Design</h3>#}
+{#                            <p class="service-info">The strength of a design lies as much in the steps taken to create it as in the final result. </p>#}
+{#                        </div><!-- /.service -->#}
+{#                    </div>#}
+{#                    <div class="col-md-3 col-xs-6">#}
+{#                        <div class="service">#}
+{#                            <img src="../../static/admin/assets/img/paper-plane.svg" alt="">#}
+{#                            <h3 class="service-title">Development</h3>#}
+{#                            <p class="service-info">Development is a way to make people aware of the services and/or products you are offering.</p>#}
+{#                        </div><!-- /.service -->#}
+{#                    </div>#}
+{#                    <div class="col-md-3 col-xs-6">#}
+{#                        <div class="service">#}
+{#                            <img src="../../static/admin/assets/img/photo.svg" alt="">#}
+{#                            <h3 class="service-title">Photography</h3>#}
+{#                            <p class="service-info">Photographs are the legacy you leave for generations to come.</p>#}
+{#                        </div><!-- /.service -->#}
+{#                    </div>#}
+{#                    <div class="col-md-3 col-xs-6">#}
+{#                        <div class="service">#}
+{#                            <img src="../../static/admin/assets/img/microphone.svg" alt="">#}
+{#                            <h3 class="service-title">Support</h3>#}
+{#                            <p class="service-info">A support network can include a variety of forms of interaction with a range of people who can support you in different ways. </p>#}
+{#                        </div><!-- /.service -->#}
+{#                    </div>#}
+{#                    <div class="col-md-3 col-xs-6">#}
+{#                        <div class="service">#}
+{#                            <img src="../../static/admin/assets/img/rocket.svg" alt="">#}
+{#                            <h3 class="service-title">Marketing</h3>#}
+{#                            <p class="service-info">Marketing is of vital importance to any business. It is the key process of researching, promoting and selling products or services to your target.</p>#}
+{#                        </div><!-- /.service -->#}
+{#                    </div>#}
+{#                    <div class="col-md-3 col-xs-6">#}
+{#                        <div class="service">#}
+{#                            <img src="../../static/admin/assets/img/basket.svg" alt="">#}
+{#                            <h3 class="service-title">Ecommerce</h3>#}
+{#                            <p class="service-info">When customers are deciding on a purchase, they start by looking online.</p>#}
+{#                        </div><!-- /.service -->#}
+{#                    </div>#}
+{#                    <div class="col-md-3 col-xs-6">#}
+{#                        <div class="service">#}
+{#                            <img src="../../static/admin/assets/img/chemestry.svg" alt="">#}
+{#                            <h3 class="service-title">Coding</h3>#}
+{#                            <p class="service-info">We use the best coding practices</p>#}
+{#                        </div><!-- /.service -->#}
+{#                    </div>#}
+{#                </div>#}
+{#            </div>#}
+{#        </section><!-- /.section-services -->#}
+{##}
+{#        <section class="site-section section-map-feature text-center">#}
+{##}
+{#            <div class="container">#}
+{#                <h2>Responsive Web Design</h2>#}
+{#                <p>Web design is responsive design. Responsive web design is web design, done right.</p>#}
+{#                <a href="#" class="btn btn-fill">Learn More</a>#}
+{#                <div class="row">#}
+{#                    <div class="col-sm-3 col-xs-6">#}
+{#                        <div class="counter-item">#}
+{#                            <p class="counter" data-to="377" data-speed="2000">0</p>#}
+{#                            <h3>Cofee Cups</h3>#}
+{#                        </div><!-- /.counter-item -->#}
+{#                    </div>#}
+{#                    <div class="col-sm-3 col-xs-6">#}
+{#                        <div class="counter-item">#}
+{#                            <p class="counter" data-to="1204" data-speed="2000">0</p>#}
+{#                            <h3>Projects completed</h3>#}
+{#                        </div> <!-- /.counter-item -->#}
+{#                    </div>#}
+{#                    <div class="col-sm-3 col-xs-6">#}
+{#                        <div class="counter-item">#}
+{#                            <p class="counter" data-to="459" data-speed="1000">0</p>#}
+{#                            <h3>Happy Clients</h3>#}
+{#                        </div><!-- /.counter-item -->#}
+{#                    </div>#}
+{#                    <div class="col-sm-3 col-xs-6">#}
+{#                        <div class="counter-item">#}
+{#                            <p class="counter" data-to="675" data-speed="1000">0</p>#}
+{#                            <h3>Average Deal</h3>#}
+{#                        </div><!-- /.counter-item -->#}
+{#                    </div>#}
+{#                </div>#}
+{#            </div>#}
+{##}
+{#        </section><!-- /.section-map-feature -->#}
+{##}
+{#        <section class="site-section section-portfolio">#}
+{#            <div class="container">#}
+{#                <div class="text-center">#}
+{#                    <h2 class="heading-separator">Latest Work</h2>#}
+{#                    <p class="subheading-text">This is some of our best work</p>#}
+{#                </div>#}
+{#                <div class="row">#}
+{#                    <div class="col-lg-3 col-md-4 col-xs-6">#}
+{#                        <div class="portfolio-item">#}
+{#                            <img src="../../static/admin/assets/img/RRR.jpg" class="img-res" alt="">#}
+{#                            <h4 class="portfolio-item-title">Portfolio item</h4>#}
+{#                            <a href="../../static/admin/portfolio-item.html"><i class="fa fa-arrow-right" aria-hidden="true"></i></a>#}
+{#                        </div><!-- /.portfolio-item -->#}
+{#                    </div>#}
+{#                    <div class="col-lg-3 col-md-4 col-xs-6">#}
+{#                        <div class="portfolio-item">#}
+{#                            <img src="../../static/admin/assets/img/FFF.jpg" class="img-res" alt="">#}
+{#                            <h4 class="portfolio-item-title">Portfolio item</h4>#}
+{#                            <a href="../../static/admin/portfolio-item.html"><i class="fa fa-arrow-right" aria-hidden="true"></i></a>#}
+{#                        </div><!-- /.portfolio-item -->#}
+{#                    </div>#}
+{#                    <div class="col-lg-3 col-md-4 col-xs-6">#}
+{#                        <div class="portfolio-item">#}
+{#                            <img src="../../static/admin/assets/img/PPP.jpg" class="img-res" alt="">#}
+{#                            <h4 class="portfolio-item-title">Portfolio item</h4>#}
+{#                            <a href="../../static/admin/portfolio-item.html"><i class="fa fa-arrow-right" aria-hidden="true"></i></a>#}
+{#                        </div><!-- /.portfolio-item -->#}
+{#                    </div>#}
+{#                    <div class="col-lg-3 col-md-4 col-xs-6">#}
+{#                        <div class="portfolio-item">#}
+{#                            <img src="../../static/admin/assets/img/OOO.jpg" class="img-res" alt="">#}
+{#                            <h4 class="portfolio-item-title">Portfolio item</h4>#}
+{#                            <a href="../../static/admin/portfolio-item.html"><i class="fa fa-arrow-right" aria-hidden="true"></i></a>#}
+{#                        </div><!-- /.portfolio-item -->#}
+{#                    </div>#}
+{#                    <div class="col-lg-3 col-md-4 col-xs-6">#}
+{#                        <div class="portfolio-item">#}
+{#                            <img src="../../static/admin/assets/img/MMM.jpg" class="img-res" alt="">#}
+{#                            <h4 class="portfolio-item-title">Portfolio item</h4>#}
+{#                            <a href="../../static/admin/portfolio-item.html"><i class="fa fa-arrow-right" aria-hidden="true"></i></a>#}
+{#                        </div><!-- /.portfolio-item -->#}
+{#                    </div>#}
+{#                    <div class="col-lg-3 col-md-4 col-xs-6">#}
+{#                        <div class="portfolio-item">#}
+{#                            <img src="../../static/admin/assets/img/DDD.jpg" class="img-res" alt="">#}
+{#                            <h4 class="portfolio-item-title">Portfolio item</h4>#}
+{#                            <a href="../../static/admin/portfolio-item.html"><i class="fa fa-arrow-right" aria-hidden="true"></i></a>#}
+{#                        </div><!-- /.portfolio-item -->#}
+{#                    </div>#}
+{#                    <div class="col-lg-3 col-md-4 col-xs-6">#}
+{#                        <div class="portfolio-item">#}
+{#                            <img src="../../static/admin/assets/img/CCC.jpg" class="img-res" alt="">#}
+{#                            <h4 class="portfolio-item-title">Portfolio item</h4>#}
+{#                            <a href="../../static/admin/portfolio-item.html"><i class="fa fa-arrow-right" aria-hidden="true"></i></a>#}
+{#                        </div><!-- /.portfolio-item -->#}
+{#                    </div>#}
+{#                    <div class="col-lg-3 col-md-4 col-xs-6">#}
+{#                        <div class="portfolio-item">#}
+{#                            <img src="../../static/admin/assets/img/NNN.jpg" class="img-res" alt="">#}
+{#                            <h4 class="portfolio-item-title">Portfolio item</h4>#}
+{#                            <a href="../../static/admin/portfolio-item.html"><i class="fa fa-arrow-right" aria-hidden="true"></i></a>#}
+{#                        </div><!-- /.portfolio-item -->#}
+{#                    </div>#}
+{#                </div>#}
+{#            </div>#}
+{#        </section><!-- /.section-portfolio -->#}
+{##}
+{#        <section class="site-section section-newsletter text-center">#}
+{#            <div class="container">#}
+{#                <h2>Subscribe our newsletters</h2>#}
+{#                <form class="form-group newsletter-group">#}
+{#                    <input type="email" class="form-control" placeholder="Your e-mail" required>#}
+{#                    <button class="btn btn-green" type="button">Subscribe</button>#}
+{#                </form><!-- /.newsletter-group -->#}
+{#            </div>#}
+{#        </section><!-- /.section-newsletter -->#}
+{##}
+{#    </main><!-- /#main -->#}
+{##}
+{#    <footer id="colophon" class="site-footer">#}
+{#        <div class="container">#}
+{#            <div class="row">#}
+{#                <div class="col-md-3 col-sm-4 col-xs-6">#}
+{#                    <a class="site-title"><span>Agency</span>Perfect</a>#}
+{#                    <p>We're a digital agency focused on creative and results-driven solutions.</p>#}
+{#                    <p>We measure our success by the results we drive for our clients.</p>#}
+{#                </div>#}
+{#                <div class="col-lg-offset-4 col-md-3 col-sm-4 col-md-offset-2 col-sm-offset-0 col-xs-6 ">#}
+{#                    <h3>Keep in touch</h3>#}
+{#                    <ul class="list-unstyled contact-links">#}
+{#                        <li><i class="fa fa-envelope" aria-hidden="true"></i><a href="mailto:info@agencyperfect.com">info@agencyperfect.com</a></li>#}
+{#                        <li><i class="fa fa-phone" aria-hidden="true"></i><a href="tel:+37400800000">+374 (00) 80 00 00 </a></li>#}
+{#                        <li><i class="fa fa-fax" aria-hidden="true"></i><a href="+37400900000">+374 (00) 90 00 00</a></li>#}
+{#                        <li><i class="fa fa-map-marker" aria-hidden="true"></i><p>20 Leo, Armenia</p></li>#}
+{#                    </ul>#}
+{#                </div>#}
+{#                <div class="clearfix visible-xs"></div>#}
+{#                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">#}
+{#                    <h3>Featured links</h3>#}
+{#                    <ul class="list-unstyled">#}
+{#                        <li class="active"><a href="index.html">Home</a></li>#}
+{#                        <li><a href="../../static/admin/blog.html">Blog</a></li>#}
+{#                        <li><a href="../../static/admin/portfolio.html">Porfolio</a></li>#}
+{#                        <li><a href="../../static/admin/contact.html">Contact</a></li>#}
+{#                    </ul>#}
+{#                </div>#}
+{#            </div>#}
+{#        </div>#}
+{#        <div class="copyright">#}
+{#            <div class="container">#}
+{#                <div class="row">#}
+{#                    <div class="col-xs-8">#}
+{#                        <div class="social-links">#}
+{#                            <a class="twitter-bg" href="#"><i class="fa fa-twitter"></i></a>#}
+{#                            <a class="facebook-bg" href="#"><i class="fa fa-facebook"></i></a>#}
+{#                            <a class="pinterest" href="#"><i class="fa fa-pinterest"></i></a>#}
+{#                            <a class="linkedin-bg" href="#"><i class="fa fa-linkedin"></i></a>#}
+{#                        </div><!-- /.social-links -->#}
+{#                    </div>#}
+{#                    <div class="col-xs-4">#}
+{#                        <div class="text-right">#}
+{#                            <p>&copy; AgencyPerfect</p>#}
+{#                            <p>All Rights Reserved</p>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div>#}
+{#            </div>#}
+{#        </div><!-- /.copyright -->#}
+{#    </footer><!-- /#footer -->#}
+{##}
+{##}
+{#    <!-- Bootstrap core JavaScript#}
+{#    ================================================== -->#}
+{#    <!-- Placed at the end of the document so the pages load faster -->#}
+{#    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>#}
+{#    <script src="../../static/admin/assets/js/bootstrap.min.js"></script>#}
+{#    <script src="../../static/admin/assets/js/bootstrap-select.min.js"></script>#}
+{#    <script src="../../static/admin/assets/js/jquery.slicknav.min.js"></script>#}
+{#    <script src="../../static/admin/assets/js/jquery.countTo.min.js"></script>#}
+{#    <script src="../../static/admin/assets/js/jquery.shuffle.min.js"></script>#}
+{#    <script src="../../static/admin/assets/js/script.js"></script>#}
+{##}
+{#</body>#}
+{#</html>#}
+{##}
+
+
+
+
+
+
+
+
+{##}
+{#<html lang="en">#}
+{##}
+{#<head>#}
+{#    <meta charset="utf-8">#}
+{#    <title>DASHMIN - Bootstrap Admin Template</title>#}
+{#    <meta content="width=device-width, initial-scale=1.0" name="viewport">#}
+{#    <meta content="" name="keywords">#}
+{#    <meta content="" name="description">#}
+{##}
+{#    <!-- Favicon -->#}
+{#    <link href="img/favicon.ico" rel="icon">#}
+{##}
+{#    <!-- Google Web Fonts -->#}
+{#    <link rel="preconnect" href="https://fonts.googleapis.com">#}
+{#    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>#}
+{#    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">#}
+{##}
+{#    <!-- Icon Font Stylesheet -->#}
+{#    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">#}
+{#    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">#}
+{##}
+{#    <!-- Libraries Stylesheet -->#}
+{#    <link href="/static/admin/assets/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">#}
+{#    <link href="/static/admin/assets/lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />#}
+{##}
+{#    <!-- Customized Bootstrap Stylesheet -->#}
+{#    <link href="/static/admin/assets/css/bootstrap.min.css" rel="stylesheet">#}
+{##}
+{#    <!-- Template Stylesheet -->#}
+{#    <link href="/static/admin/assets/css/style.css" rel="stylesheet">#}
+{#</head>#}
+{##}
+{#<body>#}
+{#    <div class="container-xxl position-relative bg-white d-flex p-0">#}
+{#        <!-- Spinner Start -->#}
+{#        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">#}
+{#            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">#}
+{#                <span class="sr-only">Loading...</span>#}
+{#            </div>#}
+{#        </div>#}
+{#        <!-- Spinner End -->#}
+{##}
+{##}
+{#        <!-- Sidebar Start -->#}
+{#        <div class="sidebar pe-4 pb-3">#}
+{#            <nav class="navbar bg-light navbar-light">#}
+{#                <a href="index.html" class="navbar-brand mx-4 mb-3">#}
+{#                    <h3 class="text-primary">QUICK FIX SORTER</h3>#}
+{#                </a>#}
+{#                <div class="d-flex align-items-center ms-4 mb-4">#}
+{#                    <div class="position-relative">#}
+{#                        <img class="rounded-circle" src="/static/admin/assets/img/index1_pics/user.jpg" alt="" style="width: 40px; height: 40px;">#}
+{#                        <div class="bg-success rounded-circle border border-2 border-white position-absolute end-0 bottom-0 p-1"></div>#}
+{#                    </div>#}
+{#                    <div class="ms-3">#}
+{#                        <h6 class="mb-0">Jhon Doe</h6>#}
+{#                        <span>Admin</span>#}
+{#                    </div>#}
+{#                </div>#}
+{#                <div class="navbar-nav w-100">#}
+{#                    <a href="/admin_home" class="nav-item nav-link active"><i class="fa fa-tachometer-alt me-2"></i>Dashboard</a>#}
+{#                    <div class="nav-item dropdown">#}
+{#                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fa fa-laptop me-2"></i>Elements</a>#}
+{#                        <div class="dropdown-menu bg-transparent border-0">#}
+{#                            <a href="button.html" class="dropdown-item">Buttons</a>#}
+{#                            <a href="typography.html" class="dropdown-item">Typography</a>#}
+{#                            <a href="element.html" class="dropdown-item">Other Elements</a>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                    <a href="/managedepartment" class="nav-item nav-link"><i class="fa fa-th me-2"></i>Department</a>#}
+{#                    <a href="/admin_emergency_rescue_team_view" class="nav-item nav-link">  <i class="fa fa-fire-extinguisher"></i>Rescue</a>#}
+{#                    <a href="/admin_emergency_number_view" class="nav-item nav-link"><i class="fa fa-table me-2"></i>Emergency</a>#}
+{#                    <a href="/admin_view_emergency_alert" class="nav-item nav-link"><i class="fa fa-chart-bar me-2"></i>Alert</a>#}
+{#                    <a href="/admin_officer_view" class="nav-item nav-link"><i class="fa fa-chart-bar me-2"></i>Officer</a>#}
+{#                    <div class="nav-item dropdown">#}
+{#                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="far fa-file-alt me-2"></i>Pages</a>#}
+{#                        <div class="dropdown-menu bg-transparent border-0">#}
+{#                            <a href="/admin_user" class="dropdown-item">User</a>#}
+{#                            <a href="/admin_feedback" class="dropdown-item">Feedback</a>#}
+{#                            <a href="/admin_officer_complaint" class="dropdown-item">Complaints</a>#}
+{#                            <a href="/admin_view_complaint" class="dropdown-item">public Complaints</a>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div>#}
+{#            </nav>#}
+{#        </div>#}
+{#        <!-- Sidebar End -->#}
+{##}
+{##}
+{#        <!-- Content Start -->#}
+{#        <div class="content">#}
+{#            <!-- Navbar Start -->#}
+{#            <nav class="navbar navbar-expand bg-light navbar-light sticky-top px-4 py-0">#}
+{#                <a href="index.html" class="navbar-brand d-flex d-lg-none me-4">#}
+{#                    <h2 class="text-primary mb-0"><i class="fa fa-hashtag"></i></h2>#}
+{#                </a>#}
+{#                <a href="#" class="sidebar-toggler flex-shrink-0">#}
+{#                    <i class="fa fa-bars"></i>#}
+{#                </a>#}
+{#                <form class="d-none d-md-flex ms-4">#}
+{#                    <input class="form-control border-0" type="search" placeholder="Search">#}
+{#                </form>#}
+{#                <div class="navbar-nav align-items-center ms-auto">#}
+{#                    <div class="nav-item dropdown">#}
+{#                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">#}
+{#                            <i class="fa fa-envelope me-lg-2"></i>#}
+{#                            <span class="d-none d-lg-inline-flex">Message</span>#}
+{#                        </a>#}
+{#                        <div class="dropdown-menu dropdown-menu-end bg-light border-0 rounded-0 rounded-bottom m-0">#}
+{#                            <a href="#" class="dropdown-item">#}
+{#                                <div class="d-flex align-items-center">#}
+{#                                    <img class="rounded-circle" src="/static/admin/assets/img/index1_pics/user.jpg" alt="" style="width: 40px; height: 40px;">#}
+{#                                    <div class="ms-2">#}
+{#                                        <h6 class="fw-normal mb-0">Jhon send you a message</h6>#}
+{#                                        <small>15 minutes ago</small>#}
+{#                                    </div>#}
+{#                                </div>#}
+{#                            </a>#}
+{#                            <hr class="dropdown-divider">#}
+{#                            <a href="#" class="dropdown-item">#}
+{#                                <div class="d-flex align-items-center">#}
+{#                                    <img class="rounded-circle" src="/static/admin/assets/img/index1_pics/user.jpg" alt="" style="width: 40px; height: 40px;">#}
+{#                                    <div class="ms-2">#}
+{#                                        <h6 class="fw-normal mb-0">Jhon send you a message</h6>#}
+{#                                        <small>15 minutes ago</small>#}
+{#                                    </div>#}
+{#                                </div>#}
+{#                            </a>#}
+{#                            <hr class="dropdown-divider">#}
+{#                            <a href="#" class="dropdown-item">#}
+{#                                <div class="d-flex align-items-center">#}
+{#                                    <img class="rounded-circle" src="/static/admin/assets/img/index1_pics/user.jpg" alt="" style="width: 40px; height: 40px;">#}
+{#                                    <div class="ms-2">#}
+{#                                        <h6 class="fw-normal mb-0">Jhon send you a message</h6>#}
+{#                                        <small>15 minutes ago</small>#}
+{#                                    </div>#}
+{#                                </div>#}
+{#                            </a>#}
+{#                            <hr class="dropdown-divider">#}
+{#                            <a href="#" class="dropdown-item text-center">See all message</a>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                    <div class="nav-item dropdown">#}
+{#                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">#}
+{#                            <i class="fa fa-bell me-lg-2"></i>#}
+{#                            <span class="d-none d-lg-inline-flex">Notificatin</span>#}
+{#                        </a>#}
+{#                        <div class="dropdown-menu dropdown-menu-end bg-light border-0 rounded-0 rounded-bottom m-0">#}
+{#                            <a href="#" class="dropdown-item">#}
+{#                                <h6 class="fw-normal mb-0">Profile updated</h6>#}
+{#                                <small>15 minutes ago</small>#}
+{#                            </a>#}
+{#                            <hr class="dropdown-divider">#}
+{#                            <a href="#" class="dropdown-item">#}
+{#                                <h6 class="fw-normal mb-0">New user added</h6>#}
+{#                                <small>15 minutes ago</small>#}
+{#                            </a>#}
+{#                            <hr class="dropdown-divider">#}
+{#                            <a href="#" class="dropdown-item">#}
+{#                                <h6 class="fw-normal mb-0">Password changed</h6>#}
+{#                                <small>15 minutes ago</small>#}
+{#                            </a>#}
+{#                            <hr class="dropdown-divider">#}
+{#                            <a href="#" class="dropdown-item text-center">See all notifications</a>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                    <div class="nav-item dropdown">#}
+{#                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">#}
+{#                            <img class="rounded-circle me-lg-2" src="/static/admin/assets/img/index1_pics/user.jpg" alt="" style="width: 40px; height: 40px;">#}
+{#                            <span class="d-none d-lg-inline-flex">John Doe</span>#}
+{#                        </a>#}
+{#                        <div class="dropdown-menu dropdown-menu-end bg-light border-0 rounded-0 rounded-bottom m-0">#}
+{#                            <a href="#" class="dropdown-item">My Profile</a>#}
+{#                            <a href="#" class="dropdown-item">Settings</a>#}
+{#                            <a href="/" class="dropdown-item">Log Out</a>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div>#}
+{#            </nav>#}
+{#            <!-- Navbar End -->#}
+{##}
+{#        <!-- Sale & Revenue Start -->#}
+{#            <div class="container-fluid pt-4 px-4">#}
+{#                <div class="row g-4">#}
+{#                    <div class="col-sm-6 col-xl-3">#}
+{#                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4">#}
+{#                            <i class="fa fa-chart-line fa-3x text-primary"></i>#}
+{#                            <div class="ms-3">#}
+{#                                <p class="mb-2">Today Sale</p>#}
+{#                                <h6 class="mb-0">$1234</h6>#}
+{#                            </div>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                    <div class="col-sm-6 col-xl-3">#}
+{#                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4">#}
+{#                            <i class="fa fa-chart-bar fa-3x text-primary"></i>#}
+{#                            <div class="ms-3">#}
+{#                                <p class="mb-2">Total Sale</p>#}
+{#                                <h6 class="mb-0">$1234</h6>#}
+{#                            </div>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                    <div class="col-sm-6 col-xl-3">#}
+{#                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4">#}
+{#                            <i class="fa fa-chart-area fa-3x text-primary"></i>#}
+{#                            <div class="ms-3">#}
+{#                                <p class="mb-2">Today Revenue</p>#}
+{#                                <h6 class="mb-0">$1234</h6>#}
+{#                            </div>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                    <div class="col-sm-6 col-xl-3">#}
+{#                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4">#}
+{#                            <i class="fa fa-chart-pie fa-3x text-primary"></i>#}
+{#                            <div class="ms-3">#}
+{#                                <p class="mb-2">Total Revenue</p>#}
+{#                                <h6 class="mb-0">$1234</h6>#}
+{#                            </div>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div>#}
+{#            </div>#}
+{#            <!-- Sale & Revenue End -->#}
+{##}
+{##}
+{##}
+{#            <!-- Sales Chart Start -->#}
+{#            <div class="container-fluid pt-4 px-4">#}
+{#                <div class="row g-4">#}
+{#                    <div class="col-sm-12 col-xl-6">#}
+{#                        <div class="bg-light text-center rounded p-4">#}
+{#                            <div class="d-flex align-items-center justify-content-between mb-4">#}
+{#                                <h6 class="mb-0">Worldwide Sales</h6>#}
+{#                                <a href="">Show All</a>#}
+{#                            </div>#}
+{#                            <canvas id="worldwide-sales"></canvas>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                    <div class="col-sm-12 col-xl-6">#}
+{#                        <div class="bg-light text-center rounded p-4">#}
+{#                            <div class="d-flex align-items-center justify-content-between mb-4">#}
+{#                                <h6 class="mb-0">Salse & Revenue</h6>#}
+{#                                <a href="">Show All</a>#}
+{#                            </div>#}
+{#                            <canvas id="salse-revenue"></canvas>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div>#}
+{#            </div>#}
+{#            <!-- Sales Chart End -->#}
+{##}
+{##}
+{#            <!-- Recent Sales Start -->#}
+{#            <div class="container-fluid pt-4 px-4">#}
+{#                <div class="bg-light text-center rounded p-4">#}
+{#                   {% block body %}#}
+{#<div class="table-responsive">#}
+{#                        <table class="table text-start align-middle table-bordered table-hover mb-0">#}
+{#                            <thead>#}
+{#                                <tr class="text-dark">#}
+{#                                    <th scope="col"><input class="form-check-input" type="checkbox"></th>#}
+{#                                    <th scope="col">SL No</th>#}
+{#                                    <th scope="col">name</th>#}
+{#                                    <th scope="col">email</th>#}
+{#                                    <th scope="col">pin</th>#}
+{#                                    <th scope="col">place</th>#}
+{#                                    <th scope="col">post</th>#}
+{#                                    <th scope="col">photo</th>#}
+{#                                </tr>#}
+{#                            </thead>#}
+{#                            <tbody>#}
+{#                            {% for i in user %}#}
+{#                                <tr>#}
+{#                                    <td><input class="form-check-input" type="checkbox"></td>#}
+{#                                    <td>{{ forloop.counter }}</td>#}
+{#                                    <td>{{ i.name }}</td>#}
+{#                                    <td>{{ i.email }}</td>#}
+{#                                    <td>{{ i.pin }}</td>#}
+{#                                    <td>{{ i.place }}</td>#}
+{#                                    <td>{{ i.post }}</td>#}
+{#                                    <td><img src={{ i.photo.url }}/></td>#}
+{##}
+{#                                    <td><a class="btn btn-sm btn-primary" href="/admin_user">Detail</a></td>#}
+{#                                </tr>#}
+{#                            {% endfor %}#}
+{##}
+{##}
+{#                            </tbody>#}
+{#                        </table>#}
+{#                    </div>#}
+{#                    {% endblock %}#}
+{#                </div>#}
+{#            </div>#}
+{#            <!-- Recent Sales End -->#}
+{##}
+{##}
+{#            <!-- Widgets Start -->#}
+{#            <div class="container-fluid pt-4 px-4">#}
+{#                <div class="row g-4">#}
+{#                    <div class="col-sm-12 col-md-6 col-xl-4">#}
+{#                        <div class="h-100 bg-light rounded p-4">#}
+{#                            <div class="d-flex align-items-center justify-content-between mb-2">#}
+{#                                <h6 class="mb-0">Messages</h6>#}
+{#                                <a href="">Show All</a>#}
+{#                            </div>#}
+{#                            <div class="d-flex align-items-center border-bottom py-3">#}
+{#                                <img class="rounded-circle flex-shrink-0" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">#}
+{#                                <div class="w-100 ms-3">#}
+{#                                    <div class="d-flex w-100 justify-content-between">#}
+{#                                        <h6 class="mb-0">Jhon Doe</h6>#}
+{#                                        <small>15 minutes ago</small>#}
+{#                                    </div>#}
+{#                                    <span>Short message goes here...</span>#}
+{#                                </div>#}
+{#                            </div>#}
+{#                            <div class="d-flex align-items-center border-bottom py-3">#}
+{#                                <img class="rounded-circle flex-shrink-0" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">#}
+{#                                <div class="w-100 ms-3">#}
+{#                                    <div class="d-flex w-100 justify-content-between">#}
+{#                                        <h6 class="mb-0">Jhon Doe</h6>#}
+{#                                        <small>15 minutes ago</small>#}
+{#                                    </div>#}
+{#                                    <span>Short message goes here...</span>#}
+{#                                </div>#}
+{#                            </div>#}
+{#                            <div class="d-flex align-items-center border-bottom py-3">#}
+{#                                <img class="rounded-circle flex-shrink-0" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">#}
+{#                                <div class="w-100 ms-3">#}
+{#                                    <div class="d-flex w-100 justify-content-between">#}
+{#                                        <h6 class="mb-0">Jhon Doe</h6>#}
+{#                                        <small>15 minutes ago</small>#}
+{#                                    </div>#}
+{#                                    <span>Short message goes here...</span>#}
+{#                                </div>#}
+{#                            </div>#}
+{#                            <div class="d-flex align-items-center pt-3">#}
+{#                                <img class="rounded-circle flex-shrink-0" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">#}
+{#                                <div class="w-100 ms-3">#}
+{#                                    <div class="d-flex w-100 justify-content-between">#}
+{#                                        <h6 class="mb-0">Jhon Doe</h6>#}
+{#                                        <small>15 minutes ago</small>#}
+{#                                    </div>#}
+{#                                    <span>Short message goes here...</span>#}
+{#                                </div>#}
+{#                            </div>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                    <div class="col-sm-12 col-md-6 col-xl-4">#}
+{#                        <div class="h-100 bg-light rounded p-4">#}
+{#                            <div class="d-flex align-items-center justify-content-between mb-4">#}
+{#                                <h6 class="mb-0">Calender</h6>#}
+{#                                <a href="">Show All</a>#}
+{#                            </div>#}
+{#                            <div id="calender"></div>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                    <div class="col-sm-12 col-md-6 col-xl-4">#}
+{#                        <div class="h-100 bg-light rounded p-4">#}
+{#                            <div class="d-flex align-items-center justify-content-between mb-4">#}
+{#                                <h6 class="mb-0">To Do List</h6>#}
+{#                                <a href="">Show All</a>#}
+{#                            </div>#}
+{#                            <div class="d-flex mb-2">#}
+{#                                <input class="form-control bg-transparent" type="text" placeholder="Enter task">#}
+{#                                <button type="button" class="btn btn-primary ms-2">Add</button>#}
+{#                            </div>#}
+{#                            <div class="d-flex align-items-center border-bottom py-2">#}
+{#                                <input class="form-check-input m-0" type="checkbox">#}
+{#                                <div class="w-100 ms-3">#}
+{#                                    <div class="d-flex w-100 align-items-center justify-content-between">#}
+{#                                        <span>Short task goes here...</span>#}
+{#                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>#}
+{#                                    </div>#}
+{#                                </div>#}
+{#                            </div>#}
+{#                            <div class="d-flex align-items-center border-bottom py-2">#}
+{#                                <input class="form-check-input m-0" type="checkbox">#}
+{#                                <div class="w-100 ms-3">#}
+{#                                    <div class="d-flex w-100 align-items-center justify-content-between">#}
+{#                                        <span>Short task goes here...</span>#}
+{#                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>#}
+{#                                    </div>#}
+{#                                </div>#}
+{#                            </div>#}
+{#                            <div class="d-flex align-items-center border-bottom py-2">#}
+{#                                <input class="form-check-input m-0" type="checkbox" checked>#}
+{#                                <div class="w-100 ms-3">#}
+{#                                    <div class="d-flex w-100 align-items-center justify-content-between">#}
+{#                                        <span><del>Short task goes here...</del></span>#}
+{#                                        <button class="btn btn-sm text-primary"><i class="fa fa-times"></i></button>#}
+{#                                    </div>#}
+{#                                </div>#}
+{#                            </div>#}
+{#                            <div class="d-flex align-items-center border-bottom py-2">#}
+{#                                <input class="form-check-input m-0" type="checkbox">#}
+{#                                <div class="w-100 ms-3">#}
+{#                                    <div class="d-flex w-100 align-items-center justify-content-between">#}
+{#                                        <span>Short task goes here...</span>#}
+{#                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>#}
+{#                                    </div>#}
+{#                                </div>#}
+{#                            </div>#}
+{#                            <div class="d-flex align-items-center pt-2">#}
+{#                                <input class="form-check-input m-0" type="checkbox">#}
+{#                                <div class="w-100 ms-3">#}
+{#                                    <div class="d-flex w-100 align-items-center justify-content-between">#}
+{#                                        <span>Short task goes here...</span>#}
+{#                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>#}
+{#                                    </div>#}
+{#                                </div>#}
+{#                            </div>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div>#}
+{#            </div>#}
+{#            <!-- Widgets End -->#}
+{##}
+{##}
+{#            <!-- Footer Start -->#}
+{#            <div class="container-fluid pt-4 px-4">#}
+{#                <div class="bg-light rounded-top p-4">#}
+{#                    <div class="row">#}
+{#                        <div class="col-12 col-sm-6 text-center text-sm-start">#}
+{#                            &copy; <a href="#">Your Site Name</a>, All Right Reserved.#}
+{#                        </div>#}
+{#                        <div class="col-12 col-sm-6 text-center text-sm-end">#}
+{#                            <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->#}
+{#                            Designed By <a href="https://htmlcodex.com">HTML Codex</a>#}
+{#                        </br>#}
+{#                        Distributed By <a class="border-bottom" href="https://themewagon.com" target="_blank">ThemeWagon</a>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div>#}
+{#            </div>#}
+{#            <!-- Footer End -->#}
+{#        </div>#}
+{#        <!-- Content End -->#}
+{##}
+{##}
+{#        <!-- Back to Top -->#}
+{#        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>#}
+{#    </div>#}
+{##}
+{#    <!-- JavaScript Libraries -->#}
+{#    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>#}
+{#    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>#}
+{#    <script src="/static/admin/assets/lib/chart/chart.min.js"></script>#}
+{#    <script src="/static/admin/assets/lib/easing/easing.min.js"></script>#}
+{#    <script src="/static/admin/assets/lib/waypoints/waypoints.min.js"></script>#}
+{#    <script src="/static/admin/assets/lib/owlcarousel/owl.carousel.min.js"></script>#}
+{#    <script src="/static/admin/assets/lib/tempusdominus/js/moment.min.js"></script>#}
+{#    <script src="/static/admin/assets/lib/tempusdominus/js/moment-timezone.min.js"></script>#}
+{#    <script src="/static/admin/assets/lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>#}
+{##}
+{#    <!-- Template Javascript -->#}
+{#    <script src="/static/admin/assets/js/main.js"></script>#}
+{#</body>#}
+{##}
+{#</html>#}
+
+
+
+
+
+
+
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="shortcut icon" href="/static/admin/assets/img/new_index/lg.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://kit-pro.fontawesome.com/releases/v5.12.1/css/pro.min.css">
+  <link rel="stylesheet" type="text/css" href="/static/admin/assets/css/style.css">
+  <title>Welcome QUICK FIX SORTER</title>
+</head>
+<body class="bg-gray-100">
+
+
+<!-- start navbar -->
+<div class="md:fixed md:w-full md:top-0 md:z-20 flex flex-row flex-wrap items-center bg-white p-6 border-b border-gray-300">
+
+    <!-- logo -->
+    <div class="flex-none w-56 flex flex-row items-center">
+      <img src="/static/admin/assets/img/new_index/lg.png" class="w-10 flex-none">
+      <strong class="capitalize ml-1 flex-1">QUICK FIX SORTER</strong>
+
+{#      <button id="sliderBtn" class="flex-none text-right text-gray-900 shadow md:block ">#}
+{#        <i class="fad fa-list-ul"></i>#}
+{#      </button>#}
+    </div>
+    <!-- end logo -->
+
+    <!-- navbar content toggle -->
+    <button id="navbarToggle" class="hidden md:block md:fixed right-0 mr-6">
+      <i class="fad fa-chevron-double-down"></i>
+    </button>
+    <!-- end navbar content toggle -->
+
+    <!-- navbar content -->
+    <div id="navbar" class="animated md:hidden md:fixed md:top-0 md:w-full md:left-0 md:mt-16 md:border-t md:border-b md:border-gray-200 md:p-10 md:bg-white flex-1 pl-3 flex flex-row flex-wrap justify-between items-center md:flex-col md:items-center">
+      <!-- left -->
+      <div class="text-gray-600 md:w-full md:flex md:flex-row md:justify-evenly md:pb-10 md:mb-10 md:border-b md:border-gray-200">
+{#        <a class="mr-2 transition duration-500 ease-in-out hover:text-gray-900" href="#" title="email"><i class="fad fa-envelope-open-text"></i></a>#}
+{#        <a class="mr-2 transition duration-500 ease-in-out hover:text-gray-900" href="#" title="email"><i class="fad fa-comments-alt"></i></a>#}
+{#        <a class="mr-2 transition duration-500 ease-in-out hover:text-gray-900" href="#" title="email"><i class="fad fa-check-circle"></i></a>#}
+{#        <a class="mr-2 transition duration-500 ease-in-out hover:text-gray-900" href="#" title="email"><i class="fad fa-calendar-exclamation"></i></a>#}
+      </div>
+      <!-- end left -->
+
+      <!-- right -->
+      <div class="flex flex-row-reverse items-center">
+
+        <!-- user -->
+        <div class="dropdown relative md:static">
+
+          <button class="menu-btn focus:outline-none focus:shadow-outline flex flex-wrap items-center">
+            <div class="w-8 h-8 overflow-hidden rounded-full">
+              <img class="w-full h-full object-cover" src="/static/admin/assets/img/new_index/img5.jpg" >
+            </div>
+
+            <div class="ml-2 capitalize flex ">
+              <h1 class="text-sm text-gray-800 font-semibold m-0 p-0 leading-none">Sura</h1>
+{#              <i class="fad fa-chevron-down ml-2 text-xs leading-none"></i>#}
+            </div>
+          </button>
+
+          <button class="hidden fixed top-0 left-0 z-10 w-full h-full menu-overflow"></button>
+
+          <div class="text-gray-500 menu hidden md:mt-10 md:w-full rounded bg-white shadow-md absolute z-20 right-0 w-40 mt-5 py-2 animated faster">
+
+            <!-- item -->
+            <a class="px-4 py-2 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 hover:text-gray-900 transition-all duration-300 ease-in-out" href="#">
+              <i class="fad fa-user-edit text-xs mr-1"></i>
+              edit my profile
+            </a>
+            <!-- end item -->
+
+            <!-- item -->
+            <a class="px-4 py-2 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 hover:text-gray-900 transition-all duration-300 ease-in-out" href="#">
+              <i class="fad fa-inbox-in text-xs mr-1"></i>
+              my inbox
+            </a>
+            <!-- end item -->
+
+            <!-- item -->
+            <a class="px-4 py-2 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 hover:text-gray-900 transition-all duration-300 ease-in-out" href="#">
+              <i class="fad fa-badge-check text-xs mr-1"></i>
+              tasks
+            </a>
+            <!-- end item -->
+
+            <!-- item -->
+            <a class="px-4 py-2 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 hover:text-gray-900 transition-all duration-300 ease-in-out" href="#">
+              <i class="fad fa-comment-alt-dots text-xs mr-1"></i>
+              chats
+            </a>
+            <!-- end item -->
+
+            <hr>
+
+            <!-- item -->
+            <a class="px-4 py-2 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 hover:text-gray-900 transition-all duration-300 ease-in-out" href="/">
+              <i class="fad fa-user-times text-xs mr-1"></i>
+              log out
+            </a>
+            <!-- end item -->
+
+          </div>
+        </div>
+        <!-- end user -->
+
+        <!-- notifcation -->
+        <div class="dropdown relative mr-5 md:static">
+
+          <button class="text-gray-500 menu-btn p-0 m-0 hover:text-gray-900 focus:text-gray-900 focus:outline-none transition-all ease-in-out duration-300">
+            <i class="fad fa-bells"></i>
+          </button>
+
+          <button class="hidden fixed top-0 left-0 z-10 w-full h-full menu-overflow"></button>
+
+          <div class="menu hidden rounded bg-white md:right-0 md:w-full shadow-md absolute z-20 right-0 w-84 mt-5 py-2 animated faster">
+            <!-- top -->
+            <div class="px-4 py-2 flex flex-row justify-between items-center capitalize font-semibold text-sm">
+              <h1>notifications</h1>
+              <div class="bg-teal-100 border border-teal-200 text-teal-500 text-xs rounded px-1">
+                <strong>5</strong>
+              </div>
+            </div>
+            <hr>
+            <!-- end top -->
+
+            <!-- body -->
+
+            <!-- item -->
+            <a class="flex flex-row items-center justify-start px-4 py-4 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 transition-all duration-300 ease-in-out" href="#">
+
+              <div class="px-3 py-2 rounded mr-3 bg-gray-100 border border-gray-300">
+                <i class="fad fa-birthday-cake text-sm"></i>
+              </div>
+
+              <div class="flex-1 flex flex-rowbg-green-100">
+                <div class="flex-1">
+                  <h1 class="text-sm font-semibold">poll..</h1>
+                  <p class="text-xs text-gray-500">text here also</p>
+                </div>
+                <div class="text-right text-xs text-gray-500">
+                  <p>4 min ago</p>
+                </div>
+              </div>
+
+            </a>
+            <hr>
+            <!-- end item -->
+
+            <!-- item -->
+            <a class="flex flex-row items-center justify-start px-4 py-4 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 transition-all duration-300 ease-in-out" href="#">
+
+              <div class="px-3 py-2 rounded mr-3 bg-gray-100 border border-gray-300">
+                <i class="fad fa-user-circle text-sm"></i>
+              </div>
+
+              <div class="flex-1 flex flex-rowbg-green-100">
+                <div class="flex-1">
+                  <h1 class="text-sm font-semibold">mohamed..</h1>
+                  <p class="text-xs text-gray-500">text here also</p>
+                </div>
+                <div class="text-right text-xs text-gray-500">
+                  <p>78 min ago</p>
+                </div>
+              </div>
+
+            </a>
+            <hr>
+            <!-- end item -->
+
+            <!-- item -->
+            <a class="flex flex-row items-center justify-start px-4 py-4 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 transition-all duration-300 ease-in-out" href="#">
+
+              <div class="px-3 py-2 rounded mr-3 bg-gray-100 border border-gray-300">
+                <i class="fad fa-images text-sm"></i>
+              </div>
+
+              <div class="flex-1 flex flex-rowbg-green-100">
+                <div class="flex-1">
+                  <h1 class="text-sm font-semibold">new imag..</h1>
+                  <p class="text-xs text-gray-500">text here also</p>
+                </div>
+                <div class="text-right text-xs text-gray-500">
+                  <p>65 min ago</p>
+                </div>
+              </div>
+
+            </a>
+            <hr>
+            <!-- end item -->
+
+            <!-- item -->
+            <a class="flex flex-row items-center justify-start px-4 py-4 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 transition-all duration-300 ease-in-out" href="#">
+
+              <div class="px-3 py-2 rounded mr-3 bg-gray-100 border border-gray-300">
+                <i class="fad fa-alarm-exclamation text-sm"></i>
+              </div>
+
+              <div class="flex-1 flex flex-rowbg-green-100">
+                <div class="flex-1">
+                  <h1 class="text-sm font-semibold">time is up..</h1>
+                  <p class="text-xs text-gray-500">text here also</p>
+                </div>
+                <div class="text-right text-xs text-gray-500">
+                  <p>1 min ago</p>
+                </div>
+              </div>
+
+            </a>
+            <!-- end item -->
+
+
+            <!-- end body -->
+
+            <!-- bottom -->
+            <hr>
+            <div class="px-4 py-2 mt-2">
+              <a href="#" class="border border-gray-300 block text-center text-xs uppercase rounded p-1 hover:text-teal-500 transition-all ease-in-out duration-500">
+                view all
+              </a>
+            </div>
+            <!-- end bottom -->
+          </div>
+        </div>
+        <!-- end notifcation -->
+
+        <!-- messages -->
+        <div class="dropdown relative mr-5 md:static">
+
+          <button class="text-gray-500 menu-btn p-0 m-0 hover:text-gray-900 focus:text-gray-900 focus:outline-none transition-all ease-in-out duration-300">
+            <i class="fad fa-comments"></i>
+          </button>
+
+          <button class="hidden fixed top-0 left-0 z-10 w-full h-full menu-overflow"></button>
+
+          <div class="menu hidden md:w-full md:right-0 rounded bg-white shadow-md absolute z-20 right-0 w-84 mt-5 py-2 animated faster">
+            <!-- top -->
+            <div class="px-4 py-2 flex flex-row justify-between items-center capitalize font-semibold text-sm">
+              <h1>messages</h1>
+              <div class="bg-teal-100 border border-teal-200 text-teal-500 text-xs rounded px-1">
+                <strong>3</strong>
+              </div>
+            </div>
+            <hr>
+            <!-- end top -->
+
+            <!-- body -->
+
+            <!-- item -->
+            <a class="flex flex-row items-center justify-start px-4 py-4 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 transition-all duration-300 ease-in-out" href="#">
+
+              <div class="w-10 h-10 rounded-full overflow-hidden mr-3 bg-gray-100 border border-gray-300">
+                <img class="w-full h-full object-cover" src="/static/admin/assets/img/new_index/user1.jpg" alt="">
+              </div>
+
+              <div class="flex-1 flex flex-rowbg-green-100">
+                <div class="flex-1">
+                  <h1 class="text-sm font-semibold">mohamed said</h1>
+                  <p class="text-xs text-gray-500">yeah i know</p>
+                </div>
+                <div class="text-right text-xs text-gray-500">
+                  <p>4 min ago</p>
+                </div>
+              </div>
+
+            </a>
+            <hr>
+            <!-- end item -->
+
+            <!-- item -->
+            <a class="flex flex-row items-center justify-start px-4 py-4 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 transition-all duration-300 ease-in-out" href="#">
+
+              <div class="w-10 h-10 rounded-full overflow-hidden mr-3 bg-gray-100 border border-gray-300">
+                <img class="w-full h-full object-cover" src="/static/admin/assets/img/new_index/user2.jpg" alt="">
+              </div>
+
+              <div class="flex-1 flex flex-rowbg-green-100">
+                <div class="flex-1">
+                  <h1 class="text-sm font-semibold">sull goldmen</h1>
+                  <p class="text-xs text-gray-500">for sure</p>
+                </div>
+                <div class="text-right text-xs text-gray-500">
+                  <p>1 day ago</p>
+                </div>
+              </div>
+
+            </a>
+            <hr>
+            <!-- end item -->
+
+            <!-- item -->
+            <a class="flex flex-row items-center justify-start px-4 py-4 block capitalize font-medium text-sm tracking-wide bg-white hover:bg-gray-200 transition-all duration-300 ease-in-out" href="#">
+
+              <div class="w-10 h-10 rounded-full overflow-hidden mr-3 bg-gray-100 border border-gray-300">
+                <img class="w-full h-full object-cover" src="/static/admin/assets/img/new_index/user3.jpg" alt="">
+              </div>
+
+              <div class="flex-1 flex flex-rowbg-green-100">
+                <div class="flex-1">
+                  <h1 class="text-sm font-semibold">mick</h1>
+                  <p class="text-xs text-gray-500">is typing ....</p>
+                </div>
+                <div class="text-right text-xs text-gray-500">
+                  <p>31 feb</p>
+                </div>
+              </div>
+
+            </a>
+            <!-- end item -->
+
+
+            <!-- end body -->
+
+            <!-- bottom -->
+            <hr>
+            <div class="px-4 py-2 mt-2">
+              <a href="#" class="border border-gray-300 block text-center text-xs uppercase rounded p-1 hover:text-teal-500 transition-all ease-in-out duration-500">
+                view all
+              </a>
+            </div>
+            <!-- end bottom -->
+          </div>
+        </div>
+        <!-- end messages -->
+
+
+      </div>
+      <!-- end right -->
+    </div>
+    <!-- end navbar content -->
+
+  </div>
+<!-- end navbar -->
+
+
+<!-- strat wrapper -->
+<div class="h-screen flex flex-row flex-wrap">
+
+    <!-- start sidebar -->
+  <div id="sideBar" class="relative flex flex-col flex-wrap bg-linear-gradient(90deg, rgb(142,158,171) 0%, rgb(238,242,243) 90%) border-r border-gray-300 p-6 flex-none w-64 md:-ml-64 md:fixed md:top-0 md:z-30 md:h-screen md:shadow-xl animated faster">
+
+
+    <!-- sidebar content -->
+    <div class="flex flex-col ">
+
+      <!-- sidebar toggle -->
+      <div class="text-right hidden md:block mb-4">
+        <button id="sideBarHideBtn">
+          <i class="fad fa-times-circle"></i>
+        </button>
+      </div>
+      <!-- end sidebar toggle -->
+
+      <h1 class="flex justify-center items-center">
+  <p class="uppercase text-xs sm:text-sm text-teal-500 mb-2 tracking-wide text-center">homes</p>
+</h1>
+
+
+
+       <a href="/admin_home" class="mb-6 capitalize font-medium text-base sm:text-lg hover:text-teal-600 transition ease-in-out duration-300 flex items-center">
+  <i class="fad fa-chart-pie text-sm sm:text-base mr-3"></i>
+  Dashboard
+</a>
+
+
+      <!-- link -->
+      <a href="/managedepartment" class=" mb-6 capitalize font-medium text-base sm:text-lg hover:text-teal-600 transition ease-in-out duration-500">
+          <i class="fa  fa-building"></i>&nbsp;&nbsp;&nbsp;
+        Department
+      </a>
+      <!-- end link -->
+
+      <!-- link -->
+      <a href="/admin_emergency_rescue_team_view" class="mb-6 capitalize font-medium text-base sm:text-lg hover:text-teal-600 transition ease-in-out duration-500">
+        <i class="fa fa-fire-extinguisher"></i>&nbsp;&nbsp;&nbsp;
+        Rescue
+      </a>
+      <!-- end link -->
+
+{#      <p class="uppercase text-xs text-gray-600 mb-4 mt-4 tracking-wider">apps</p>#}
+
+      <!-- link -->
+      <a href="/admin_emergency_number_view" class="mb-6 capitalize font-medium text-base sm:text-lg hover:text-teal-600 transition ease-in-out duration-500">
+        <i class="fa fa-phone-volume"></i>&nbsp;&nbsp;&nbsp;
+        Emergency
+      </a>
+      <!-- end link -->
+
+      <!-- link -->
+      <a href="/admin_view_emergency_alert" class="mb-6 capitalize font-medium text-base sm:text-lg hover:text-teal-600 transition ease-in-out duration-500">
+          <i class="fad fa-whistle text-xs mr-2"></i>&nbsp;&nbsp;&nbsp;
+          Alert
+      </a>
+      <!-- end link -->
+
+      <!-- link -->
+      <a href="/admin_officer_view" class="mb-6 capitalize font-medium text-base sm:text-lg hover:text-teal-600 transition ease-in-out duration-500">
+        <i class="fa  fa-user-nurse"></i>&nbsp;&nbsp;&nbsp;
+        Officer
+      </a>
+      <!-- end link -->
+
+      <!-- link -->
+      <a href="/admin_user" class="mb-6 capitalize font-medium text-base sm:text-lg hover:text-teal-600 transition ease-in-out duration-500">
+        <i class="fa  fa-user-tie"></i> &nbsp;&nbsp;&nbsp;
+          User
+      </a>
+      <!-- end link -->
+
+      <!-- link -->
+      <a href="/admin_feedback" class="mb-6 capitalize font-medium text-base sm:text-lg hover:text-teal-600 transition ease-in-out duration-500">
+        <i class="fad fa-file-invoice-dollar text-xs mr-2"></i>&nbsp;&nbsp;&nbsp;
+        Feedback
+      </a>
+      <!-- end link -->
+
+      <!-- link -->
+      <a href="/admin_officer_complaint" class="mb-6 capitalize font-medium text-base sm:text-lg hover:text-teal-600 transition ease-in-out duration-500">
+        <i class="fad fa-folder-open text-xs mr-2"></i>&nbsp;&nbsp;&nbsp;
+        Complaints
+      </a>
+      <!-- end link -->
+
+
+
+      <!-- link -->
+      <a href="/admin_view_complaint" class="mb-6 capitalize font-medium text-base sm:text-lg hover:text-teal-600 transition ease-in-out duration-500">
+        <i class="fa fa-file"></i>&nbsp;&nbsp;&nbsp;
+        public Complaints
+      </a>
+
+
+        <a href="/logout" class="mb-6 capitalize font-medium text-base sm:text-lg hover:text-teal-600 transition ease-in-out duration-500">
+            <i class="fad fa-user-times text-xs mr-1"></i>&nbsp;&nbsp;&nbsp;
+              log out
+
+      </a>
+      <!-- end link -->
+
+
+      <!-- end link -->
+
+
+
+    </div>
+    <!-- end sidebar content -->
+
+  </div>
+  <!-- end sidbar -->
+
+  <!-- strat content -->
+  <div class="bg-gray-100 flex-1 p-6 md:mt-16">
+
+    <!-- congrats & summary -->
+    <div class="grid grid-cols-3 lg:grid-cols-1 gap-5">
+      <!-- congrats -->
+{#<div class="card col-span-1">#}
+{##}
+{#    <div class="card-body h-full flex flex-col justify-between">#}
+{##}
+{#        <div>#}
+{#            <h1 class="text-lg font-bold tracking-wide">Congratulations Moe!</h1>#}
+{#            <p class="text-gray-600 mt-2">Best seller of the month</p>#}
+{#        </div>#}
+{##}
+{#        <div class="flex flex-row mt-10 items-end">#}
+{##}
+{#            <div class="flex-1">#}
+{#                <h1 class="font-extrabold text-4xl text-teal-400">$89k</h1>#}
+{#                <p class="mt-3 mb-4 text-xs text-gray-500">You have done 57.6% more sales today.</p>#}
+{#                <a href="#" class="btn-shadow py-3">#}
+{#                    view sales#}
+{#                </a>#}
+{#            </div>#}
+{##}
+{#            <div class="flex-1 ml-10 w-32 h-32 lg:w-auto lg:h-auto overflow-hidden">#}
+{#                <img class="object-cover" src="/static/admin/assets/img/new_index/congrats.svg">#}
+{#            </div>#}
+{##}
+{#        </div>#}
+{##}
+{#    </div>#}
+{##}
+{#</div>#}
+<!-- end congrats -->
+      <div class="card p-0 overflow-hidden col-span-2 lg:col-span-1 flex flex-row lg:flex-col">
+
+    <!-- right -->
+    <div class="border-r border-gray-200 w-2/3 lg:w-full lg:mb-5">
+
+        <!-- top -->
+{#        <div class="p-5 flex flex-row flex-wrap justify-between items-center">#}
+{#            <h2 class="font-bold text-lg">Order Summary</h2>#}
+{#            <div class="flex flex-row justify-center items-center">#}
+{#                <a href="#" class="btn mr-4 text-sm py-2 block">month</a>#}
+{#                <a href="#" class="btn-shadow text-sm py-2 block">week</a>#}
+{#            </div>#}
+{#        </div>#}
+        <!-- end top -->
+
+        <!-- chart -->
+
+        <!-- end chart -->
+
+    </div>
+    <!-- end right -->
+
+    <!-- left -->
+    <div class="w-1/3 lg:w-full">
+
+        <!-- top -->
+{#        <div class="p-5 border-b border-gray-200">#}
+{#            <h2 class="font-bold text-lg mb-6">Sales History</h2>#}
+{##}
+{#            <div class="flex flex-row justify-between mb-3">#}
+{#                <div class="">#}
+{#                    <h4 class="text-gray-600 font-thin">Puma Shoes</h4>#}
+{#                    <p class="text-gray-400 text-xs font-hairline">30 min ago</p>#}
+{#                </div>#}
+{#                <div class="text-sm font-medium">#}
+{#                    <span class="text-green-400">+</span> $250#}
+{#                </div>#}
+{#            </div>#}
+{##}
+{#            <div class="flex flex-row justify-between mb-3">#}
+{#                <div class="">#}
+{#                    <h4 class="text-gray-600 font-thin">Google Pixel 4 xl</h4>#}
+{#                    <p class="text-gray-400 text-xs font-hairline">1 day ago</p>#}
+{#                </div>#}
+{#                <div class="text-sm font-medium">#}
+{#                    <span class="text-red-400">-</span> $10#}
+{#                </div>#}
+{#            </div>#}
+{##}
+{#            <div class="flex flex-row justify-between">#}
+{#                <div class="">#}
+{#                    <h4 class="text-gray-600 font-thin">Nike Air Jordan</h4>#}
+{#                    <p class="text-gray-400 text-xs font-hairline">2 hour ago</p>#}
+{#                </div>#}
+{#                <div class="text-sm font-medium">#}
+{#                    <span class="text-red-400">-</span> $98#}
+{#                </div>#}
+{#            </div>#}
+{##}
+{##}
+{##}
+{#        </div>#}
+        <!-- end top -->
+
+        <!-- bottom -->
+{#        <div class="p-5">#}
+{#            <h2 class="font-bold text-lg mb-2">Sales History</h2>#}
+{#            <strong class="text-teal-400 font-extrabold text-xl">$82,950.96</strong>#}
+{##}
+{#            <div class="bg-gray-300 h-2 rounded-full mt-2 relative">#}
+{#                <div class="rounded-full bg-teal-400 h-full w-3/4 shadow-md"></div>#}
+{#            </div>#}
+{#        </div>#}
+        <!-- end bottom -->
+
+    </div>
+    <!-- end left -->
+
+</div>
+
+
+
+    </div>
+    <!-- end congrats & summary -->
+
+    <!-- status -->
+
+
+  <div class="grid grid-cols-5 gap-5 mt-5 lg:grid-cols-2">
+
+    <!-- status -->
+<div class="card col-span-1" style="border: 2px solid #000000; background: linear-gradient(90deg, rgb(132,167,129) 0%, rgb(255,255,255) 110%);">
+    <div class="card-body" style="text-align: center;">
+        <i class="fa fa-user-tie"></i>
+        <h5 class="uppercase text-xs tracking-wider font-extrabold">Total Users</h5>
+        <h1 class="capitalize text-lg mt-1 mb-1">{{ request.session.user_count }}<span class="num-3"></span><span class="text-xs tracking-widest font-extrabold"></span> <span class="num-2"></span></h1>
+    </div>
+</div>
+
+    <!-- status -->
+
+    <!-- status -->
+<div class="card col-span-1" style="border: 2px solid #000000; background: linear-gradient(90deg, rgb(132,167,129) 0%, rgb(255,255,255) 110%);">
+        <div class="card-body"style="text-align: center;">
+            <i class="fa  fa-newspaper"></i>
+            <h5 class="uppercase text-xs tracking-wider font-extrabold">Total Complaints</h5>
+            <h1 class="capitalize text-lg mt-1 mb-1">{{ request.session.c_count }}<span class="num-3"></span>  <span class="text-xs tracking-widest font-extrabold"></span>  <span class="num-2"></span></h1>
+        </div>
+    </div>
+    <!-- status -->
+
+    <!-- status -->
+{#    <div class="card col-span-1"style="border: 2px solid #000000; background: linear-gradient(90deg, rgb(142,158,171) 0%,  rgb(238,242,243) 90%);">#}
+      <div class="card col-span-1" style="border: 2px solid #000000; background: linear-gradient(90deg, rgb(132,167,129) 0%, rgb(255,255,255) 110%);">
+
+      <div class="card-body"style="text-align: center;">
+            <i class="fa  fa-building"></i>
+            <h5 class="uppercase text-xs tracking-wider font-extrabold">Total department</h5>
+            <h1 class="capitalize text-lg mt-1 mb-1">{{ request.session.department_count }}<span class="num-3"></span>  <span class="text-xs tracking-widest font-extrabold"></span> <span class="num-2"> </span></h1>
+        </div>
+    </div>
+    <!-- status -->
+
+    <!-- status -->
+<div class="card col-span-1" style="border: 2px solid #000000; background: linear-gradient(90deg, rgb(132,167,129) 0%, rgb(255,255,255) 110%);">
+    <div class="card-body" style="text-align: center;">
+        <i class="fa fa-fire-extinguisher"></i>
+        <h5 class="uppercase text-xs tracking-wider font-extrabold">Total Emergency Rescue Team</h5>
+        <h1 class="capitalize text-lg mt-1 mb-1">
+            {{ request.session.emergency_rescue_team_count }}<span class="num-3"></span>
+            <span class="text-xs tracking-widest font-extrabold"></span>
+            <span class="num-2"></span>
+        </h1>
+    </div>
+</div>
+
+    <!-- status -->
+
+    <!-- status -->
+<div class="card col-span-1" style="border: 2px solid #000000; background: linear-gradient(90deg, rgb(132,167,129) 0%, rgb(255,255,255) 110%);">
+        <div class="card-body"style="text-align: center;">
+            <i class="fa  fa-user-nurse"></i>
+            <h5 class="uppercase text-xs tracking-wider font-extrabold">Total officers</h5>
+            <h1 class="capitalize text-lg mt-1 mb-1">{{ request.session.officer_table_count }}<span class="num-3"></span>  <span class="text-xs tracking-widest font-extrabold"> </span> <span class="num-2"></span> </h1>
+        </div>
+    </div>
+
+    <!-- Officers -->
+{#    <div class="card col-span-1 lg:col-span-2" style="border: 2px solid #6ED1C5;">#}
+{#        <div class="card-body">#}
+{#            <h5 class="uppercase text-xs tracking-wider font-extrabold">Officers</h5>#}
+{#            <h1 class="capitalize text-lg mt-1 mb-1">#}
+{#                {{ request.session.officer_table_count }}#}
+{#            </h1>#}
+{#        </div>#}
+{#    </div>#}
+</div><br><br>
+
+
+
+    <!-- end status -->
+
+    <!-- best seller & traffic -->
+{#    <div class="grid grid-cols-1 lg:grid-cols-1 gap-5 mt-5"style="border: 2px solid #000;">#}
+{#      <div class="card">#}
+{##}
+    <div class="card-body">
+{#        <div class="flex flex-row justify-between items-center">#}
+{#            <h1 class="font-extrabold text-lg">best sellers</h1>#}
+{#            <a href="#" class="btn-gray text-sm">view all</a>#}
+{#        </div>#}
+{##}
+{#        <table class="table-auto w-full mt-5 text-right">#}
+{##}
+{#            <thead>#}
+{#                <tr>#}
+{#                    <td class="py-4 font-extrabold text-sm text-left">product</td>#}
+{#                    <td class="py-4 font-extrabold text-sm">price</td>#}
+{#                    <td class="py-4 font-extrabold text-sm">sold</td>#}
+{#                    <td class="py-4 font-extrabold text-sm">profit</td>#}
+{#                </tr>#}
+{#            </thead>#}
+{##}
+{#            <tbody>#}
+{##}
+{#                <!-- item -->#}
+{#                <tr class="">#}
+{#                    <td class="py-4 text-sm text-gray-600 flex flex-row items-center text-left">#}
+{#                        <div class="w-8 h-8 overflow-hidden mr-3">#}
+{#                            <img src="/static/admin/assets/img/new_index/sneakers.svg" class="object-cover">#}
+{#                        </div>#}
+{#                        Sneakers and Tennis#}
+{#                    </td>#}
+{#                    <td class="py-4 text-xs text-gray-600">$ <span class="num-2"></span></td>#}
+{#                    <td class="py-4 text-xs text-gray-600"><span class="num-3"></span></td>#}
+{#                    <td class="py-4 text-xs text-gray-600">$ <span class="num-4"></span></td>#}
+{#                </tr>#}
+{#                <!-- end item -->#}
+{##}
+{#                <!-- item -->#}
+{#                <tr class="">#}
+{#                    <td class="py-4 text-sm text-gray-600 flex flex-row items-center">#}
+{#                        <div class="w-8 h-8 overflow-hidden mr-3">#}
+{#                            <img src="/static/admin/assets/img/new_index/socks.svg" class="object-cover">#}
+{#                        </div>#}
+{#                        Crazy Socks & Graphic Socks for Men#}
+{#                    </td>#}
+{#                    <td class="py-4 text-xs text-gray-600">$ <span class="num-2"></span></td>#}
+{#                    <td class="py-4 text-xs text-gray-600"><span class="num-3"></span></td>#}
+{#                    <td class="py-4 text-xs text-gray-600">$ <span class="num-4"></span></td>#}
+{#                </tr>#}
+{#                <!-- end item -->#}
+{##}
+{#                <!-- item -->#}
+{#                <tr class="">#}
+{#                    <td class="py-4 text-sm text-gray-600 flex flex-row items-center">#}
+{#                        <div class="w-8 h-8 overflow-hidden mr-3">#}
+{#                            <img src="/static/admin/assets/img/new_index/soccer.svg" class="object-cover">#}
+{#                        </div>#}
+{#                        Adidas Soccer Ball#}
+{#                    </td>#}
+{#                    <td class="py-4 text-xs text-gray-600">$ <span class="num-2"></span></td>#}
+{#                    <td class="py-4 text-xs text-gray-600"><span class="num-3"></span></td>#}
+{#                    <td class="py-4 text-xs text-gray-600">$ <span class="num-4"></span></td>#}
+{#                </tr>#}
+{#                <!-- end item -->#}
+{##}
+{#                <!-- item -->#}
+{#                <tr class="">#}
+{#                    <td class="py-4 text-sm text-gray-600 flex flex-row items-center">#}
+{#                        <div class="w-8 h-8 overflow-hidden mr-3">#}
+{#                            <img src="/static/admin/assets/img/new_index/food.svg" class="object-cover">#}
+{#                        </div>#}
+{#                        Best Chocolate Chip Cookies#}
+{#                    </td>#}
+{#                    <td class="py-4 text-xs text-gray-600">$ <span class="num-2"></span></td>#}
+{#                    <td class="py-4 text-xs text-gray-600"><span class="num-3"></span></td>#}
+{#                    <td class="py-4 text-xs text-gray-600">$ <span class="num-4"></span></td>#}
+{#                </tr>#}
+{#                <!-- end item -->#}
+{##}
+{#            </tbody>#}
+{##}
+{#        </table>#}
+{##}
+{#    </div>#}
+{#</div>#}
+      <div class="card">
+
+    <div class="card-body" style="background-color: rgba(128,128,128,0.53)">
+{#        <h2 class="font-bold text-lg mb-10">Recent Orders</h2>#}
+        {% block body %}
+
+            <img src="/static/admin/assets/img/bgimg.jpg"><br><br>
+     {% endblock %}
+
+    <!-- start a table -->
+{#    <table class="table-fixed w-full">#}
+{##}
+{#        <!-- table head -->#}
+{#        <thead class="text-left">#}
+{#            <tr>#}
+{#                <th class="w-1/2 pb-10 text-sm font-extrabold tracking-wide">customer</th>#}
+{#                <th class="w-1/4 pb-10 text-sm font-extrabold tracking-wide text-right">Product</th>#}
+{#                <th class="w-1/4 pb-10 text-sm font-extrabold tracking-wide text-right">Invoice</th>#}
+{#                <th class="w-1/4 pb-10 text-sm font-extrabold tracking-wide text-right">price</th>#}
+{#                <th class="w-1/4 pb-10 text-sm font-extrabold tracking-wide text-right">status</th>#}
+{#            </tr>#}
+{#        </thead>#}
+{#        <!-- end table head -->#}
+{##}
+{#        <!-- table body -->#}
+{#        <tbody class="text-left text-gray-600">#}
+{##}
+{#            <!-- item -->#}
+{#            <tr>#}
+{#                <!-- name -->#}
+{#                <th class="w-1/2 mb-4 text-xs font-extrabold tracking-wider flex flex-row items-center w-full">#}
+{#                    <div class="w-8 h-8 overflow-hidden rounded-full">#}
+{#                        <img src="/static/admin/assets/img/new_index/user2.jpg" class="object-cover">#}
+{#                    </div>#}
+{#                    <p class="ml-3 name-1">user name</p>#}
+{#                </th>#}
+{#                <!-- name -->#}
+{##}
+{#                <!-- product -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">Nike Sport</th>#}
+{#                <!-- product -->#}
+{##}
+{#                <!-- invoice -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">#<span class="num-4"></span></th>#}
+{#                <!-- invoice -->#}
+{##}
+{#                <!-- price -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">$<span class="num-2"></span></th>#}
+{#                <!-- price -->#}
+{##}
+{#                <!-- status -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">shipped</th>#}
+{#                <!-- status -->#}
+{##}
+{#            </tr>#}
+{#            <!-- item -->#}
+{##}
+{##}
+{#            <!-- item -->#}
+{#            <tr>#}
+{#                <!-- name -->#}
+{#                <th class="w-1/2 mb-4 text-xs font-extrabold tracking-wider flex flex-row items-center w-full">#}
+{#                    <div class="w-8 h-8 overflow-hidden rounded-full">#}
+{#                        <img src="/static/admin/assets/img/new_index/user3.jpg" class="object-cover">#}
+{#                    </div>#}
+{#                    <p class="ml-3 name-1">user name</p>#}
+{#                </th>#}
+{#                <!-- name -->#}
+{##}
+{#                <!-- product -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">Nike Sport</th>#}
+{#                <!-- product -->#}
+{##}
+{#                <!-- invoice -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">#<span class="num-4"></span></th>#}
+{#                <!-- invoice -->#}
+{##}
+{#                <!-- price -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">$<span class="num-2"></span></th>#}
+{#                <!-- price -->#}
+{##}
+{#                <!-- status -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">shipped</th>#}
+{#                <!-- status -->#}
+{##}
+{#            </tr>#}
+{#            <!-- item -->#}
+{##}
+{##}
+{#            <!-- item -->#}
+{#            <tr>#}
+{#                <!-- name -->#}
+{#                <th class="w-1/2 mb-4 text-xs font-extrabold tracking-wider flex flex-row items-center w-full">#}
+{#                    <div class="w-8 h-8 overflow-hidden rounded-full">#}
+{#                        <img src="/static/admin/assets/img/new_index/user2.jpg" class="object-cover">#}
+{#                    </div>#}
+{#                    <p class="ml-3 name-1">user name</p>#}
+{#                </th>#}
+{#                <!-- name -->#}
+{##}
+{#                <!-- product -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">Nike Sport</th>#}
+{#                <!-- product -->#}
+{##}
+{#                <!-- invoice -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">#<span class="num-4"></span></th>#}
+{#                <!-- invoice -->#}
+{##}
+{#                <!-- price -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">$<span class="num-2"></span></th>#}
+{#                <!-- price -->#}
+{##}
+{#                <!-- status -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">shipped</th>#}
+{#                <!-- status -->#}
+{##}
+{#            </tr>#}
+{#            <!-- item -->#}
+{##}
+{#            <!-- item -->#}
+{#            <tr>#}
+{#                <!-- name -->#}
+{#                <th class="w-1/2 mb-4 text-xs font-extrabold tracking-wider flex flex-row items-center w-full">#}
+{#                    <div class="w-8 h-8 overflow-hidden rounded-full">#}
+{#                        <img src="/static/admin/assets/img/new_index/user1.jpg" class="object-cover">#}
+{#                    </div>#}
+{#                    <p class="ml-3 name-1">user name</p>#}
+{#                </th>#}
+{#                <!-- name -->#}
+{##}
+{#                <!-- product -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">Nike Sport</th>#}
+{#                <!-- product -->#}
+{##}
+{#                <!-- invoice -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">#<span class="num-4"></span></th>#}
+{#                <!-- invoice -->#}
+{##}
+{#                <!-- price -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">$<span class="num-2"></span></th>#}
+{#                <!-- price -->#}
+{##}
+{#                <!-- status -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">shipped</th>#}
+{#                <!-- status -->#}
+{##}
+{#            </tr>#}
+{#            <!-- item -->#}
+{##}
+{#            <!-- item -->#}
+{#            <tr>#}
+{#                <!-- name -->#}
+{#                <th class="w-1/2 mb-4 text-xs font-extrabold tracking-wider flex flex-row items-center w-full">#}
+{#                    <div class="w-8 h-8 overflow-hidden rounded-full">#}
+{#                        <img src="/static/admin/assets/img/new_index/user3.jpg" class="object-cover">#}
+{#                    </div>#}
+{#                    <p class="ml-3 name-1">user name</p>#}
+{#                </th>#}
+{#                <!-- name -->#}
+{##}
+{#                <!-- product -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">Nike Sport</th>#}
+{#                <!-- product -->#}
+{##}
+{#                <!-- invoice -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">#<span class="num-4"></span></th>#}
+{#                <!-- invoice -->#}
+{##}
+{#                <!-- price -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">$<span class="num-2"></span></th>#}
+{#                <!-- price -->#}
+{##}
+{#                <!-- status -->#}
+{#                <th class="w-1/4 mb-4 text-xs font-extrabold tracking-wider text-right">shipped</th>#}
+{#                <!-- status -->#}
+{##}
+{#            </tr>#}
+{#            <!-- item -->#}
+{##}
+{##}
+{##}
+{##}
+{#        </tbody>#}
+{#        <!-- end table body -->#}
+{##}
+{#    </table>#}
+    <!-- end a table -->
+
+
+</div>
+
+
+
+    </div>
+    <!-- end best seller & traffic -->
+
+
+  </div>
+  <!-- end content -->
+
+</div>
+</div>
+<!-- end wrapper -->
+
+<!-- script -->
+<script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+{#<script src="/static/admin/assets/js/scripts.js"></script>#}
+<!-- end script -->
+
+
+</body>
+</html>
+

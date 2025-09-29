@@ -1,0 +1,142 @@
+<!--Author: W3layouts
+Author URL: http://w3layouts.com
+License: Creative Commons Attribution 3.0 Unported
+License URL: http://creativecommons.org/licenses/by/3.0/
+-->
+<html lang="en">
+<head>
+<title>Online Login Form Responsive Widget Template :: w3layouts</title>
+<!-- Meta tag Keywords -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="Online Login Form Responsive Widget,Login form widgets, Sign up Web forms , Login signup Responsive web form,Flat Pricing table,Flat Drop downs,Registration Forms,News letter Forms,Elements" />
+<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false);
+function hideURLbar(){ window.scrollTo(0,1); } </script>
+<!-- Meta tag Keywords -->
+<!-- css files -->
+<link rel="stylesheet" href="../static/css/style.css" type="text/css" media="all" /> <!-- Style-CSS -->
+<link rel="stylesheet" href="../static/css/font-awesome.css"> <!-- Font-Awesome-Icons-CSS -->
+<!-- //css files -->
+<!-- online-fonts -->
+<link href="//fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">
+<link href="//fonts.googleapis.com/css?family=Dosis:200,300,400,500,600,700,800&amp;subset=latin-ext" rel="stylesheet">
+<!-- //online-fonts -->
+</head>
+<style>
+    body{
+        background-image: url("/static/images/gpt.webp");
+    }
+
+
+</style>
+<body>
+
+<!-- Dynamic Toast Notification -->
+<div id="toast" style="display: none; position: fixed; top: 20px; left: 50%; transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.85); color: white; padding: 15px 25px; border-radius: 30px;
+    font-size: 16px; text-align: center; min-width: 250px; max-width: 80%; opacity: 0;
+    pointer-events: none; transition: opacity 0.5s ease-in-out, top 0.5s ease-in-out;">
+    <p id="toast-message"></p>
+</div>
+
+<!-- main -->
+<div class="center-container">
+	<!--header-->
+	<div class="header-w3l">
+    <h1 style="font-family: 'Open Sans', sans-serif; font-size: 40px; font-weight: bold; color: #ffffff; text-align: center; letter-spacing: 1px; text-transform: uppercase;"><b>QUICK FIX SORTER</b></h1>
+</div>
+
+	<!--//header-->
+	<div class="main-content-agile">
+		<div class="sub-main-w3">
+			<div class="wthree-pro">
+    <h2 style="color: #fffa84;">Login Quick</h2>
+</div><br>
+
+			<form id="loginForm">
+    <div class="pom-agile">
+        <input placeholder="E-mail" name="Name" class="user" type="email" required="">
+{#        <span class="icon1"><i class="fa fa-user"></i></span>#}
+    </div>
+    <div class="pom-agile">
+        <input placeholder="Password" name="Password" class="pass" type="password" required="">
+{#        <span class="icon2"><i class="fa fa-key"></i></span>#}
+    </div>
+    <div class="center-container">
+        <div class="sub-w3l">
+            <h6><a href="#">Forgot Password?</a></h6>
+            <div class="right-w3l">
+                <input type="submit" value="Login">
+            </div>
+        </div>
+    </div>
+</form>
+
+		</div>
+	</div>
+	<!--//main-->
+	<!--footer-->
+{#	<div class="footer">#}
+{#		<p>&copy; QUICK FIX SORTER Online Login Form. All rights reserved | Design by .....!#}
+{#            <a href="http://w3layouts.com">W3layouts</a></p>#}
+{#	</div>#}
+	<!--//footer-->
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(document).ready(function () {
+        $("#loginForm").submit(function (event) {
+            event.preventDefault(); // Prevents page refresh
+
+            $.ajax({
+                type: "POST",
+                url: "/login_post",
+                data: $(this).serialize(),
+                dataType: "json",
+                success: function (response) {
+                    showToast(response.message, response.status);
+
+{#                    alert(response.redirect_url)#}
+
+                    if (response.status === "success") {
+                        setTimeout(function () {
+                            window.location.href = response.redirect_url;
+                        }, 2000); // Redirect after 2 sec
+                    }
+                },
+                error: function () {
+                    showToast("Something went wrong!", "error");
+                }
+            });
+        });
+
+        function showToast(message, type) {
+            var toast = $("#toast");
+            var toastMessage = $("#toast-message");
+
+            toastMessage.text(message);
+            toast.css({
+                "display": "block",
+                "opacity": "1",
+                "pointer-events": "auto",
+                "background": type === "success" ? "#6eaf14" : "#e74823"
+            });
+
+          setTimeout(function () {
+    toast.css("opacity", "0");
+
+{#    setTimeout(function () {#}
+{#        toast.css("display", "none");#}
+{#        window.location.href = "/admin_home"; // Redirect immediately after fade-out#}
+{#    }, 300); // Reduced from 500ms to 300ms for faster hiding#}
+}, 700); // Reduced from 3000ms to 1500ms for faster redirection
+
+
+        }
+    });
+</script>
+
+</body>
+</html>
+

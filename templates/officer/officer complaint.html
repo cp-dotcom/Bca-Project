@@ -1,0 +1,214 @@
+{##}
+{#{% extends 'officer/index.html' %}#}
+{#{% block body %}#}
+{#<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">#}
+{#<html xmlns="http://www.w3.org/1999/xhtml">#}
+{#<head>#}
+{#<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />#}
+{#<title>Untitled Document</title>#}
+{#</head>#}
+{##}
+{#<body>#}
+{#<form id="form1" name="form1" method="post" action="">#}
+{#  <table width="275" height="98" border="1">#}
+{#    <tr>#}
+{#      <td>officer</td>#}
+{#      <td>user</td>#}
+{#      <td>date</td>#}
+{#      <td>status</td>#}
+{#      <td>complaint</td>#}
+{#      <td>reply</td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td><a href="#">reply</a></td>#}
+{#    </tr>#}
+{#  </table>#}
+{#</form>#}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+
+
+{#{% extends 'officer/index.html' %}#}
+{#{% block body %}#}
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#  <meta charset="UTF-8">#}
+{#  <meta name="viewport" content="width=device-width, initial-scale=1.0">#}
+{#  <title>Complaints Table</title>#}
+{#  <!-- Bootstrap CSS -->#}
+{#  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">#}
+{#  <style>#}
+{#    body {#}
+{#      background-color: #f8f9fa;#}
+{#    }#}
+{#    .table-container {#}
+{#      margin-top: 30px;#}
+{#      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);#}
+{#      border-radius: 8px;#}
+{#      overflow: hidden;#}
+{#    }#}
+{#    .table thead th {#}
+{#      background-color: #343a40;#}
+{#      color: white;#}
+{#      text-align: center;#}
+{#    }#}
+{#    .table tbody td {#}
+{#      vertical-align: middle;#}
+{#      text-align: center;#}
+{#    }#}
+{#    .btn-reply {#}
+{#      background-color: #343a40;#}
+{#      color: white;#}
+{#      border: none;#}
+{#      border-radius: 5px;#}
+{#      padding: 5px 10px;#}
+{#      text-decoration: none;#}
+{#    }#}
+{#    .btn-reply:hover {#}
+{#      background-color: #aab3a3;#}
+{#      color: white;#}
+{#    }#}
+{#  </style>#}
+{#</head>#}
+{#<body>#}
+{#  <div class="container table-container p-4 bg-white">#}
+{#    <h1 class="text-center mb-4 text-primary">Complaints Table</h1>#}
+{#    <div class="table-responsive">#}
+{#      <table class="table table-bordered table-hover">#}
+{#        <thead>#}
+{#          <tr>#}
+{#            <th>Officer</th>#}
+{#            <th>User</th>#}
+{#            <th>Date</th>#}
+{#            <th>Status</th>#}
+{#            <th>Complaint</th>#}
+{#            <th>Reply</th>#}
+{#          </tr>#}
+{#        </thead>#}
+{#        <tbody>#}
+{#          <tr>#}
+{#            <td>John Doe</td>#}
+{#            <td>Jane Smith</td>#}
+{#            <td>2024-12-27</td>#}
+{#            <td>Pending</td>#}
+{#            <td>Lorem ipsum dolor sit amet...</td>#}
+{#            <td><a href="#" class="btn-reply">Reply</a></td>#}
+{#          </tr>#}
+{#          <tr>#}
+{#            <td>Sarah Connor</td>#}
+{#            <td>John Connor</td>#}
+{#            <td>2024-12-26</td>#}
+{#            <td>Resolved</td>#}
+{#            <td>Nullam convallis turpis...</td>#}
+{#            <td><a href="#" class="btn-reply">Reply</a></td>#}
+{#          </tr>#}
+{#          <!-- Add more rows as needed -->#}
+{#        </tbody>#}
+{#      </table>#}
+{#    </div>#}
+{#  </div>#}
+{##}
+{#  <!-- Bootstrap JS -->#}
+{#  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>#}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+
+
+
+{#{% extends 'officer/index.html' %}#}
+{#{% block body %}#}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complaints Table</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .table-container {
+      margin-top: 30px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .table thead th {
+      background-color: #343a40;
+      color: white;
+      text-align: center;
+    }
+    .table tbody td {
+      vertical-align: middle;
+      text-align: center;
+    }
+    .btn-reply {
+      background-color: #343a40;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      padding: 5px 10px;
+      text-decoration: none;
+    }
+    .btn-reply:hover {
+      background-color: #aab3a3;
+      color: white;
+    }
+
+    /* Update title color to #343a40 */
+    h1 {
+      color: #343a40;
+    }
+  </style>
+</head>
+<body>
+  <div class="container mt-5 table-container p-4 bg-white">
+    <h1 class="text-center mb-4">Complaints Table</h1>
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover">
+        <thead>
+          <tr>
+{#            <th>Officer</th>#}
+            <th>User</th>
+            <th>Date</th>
+{#            <th>Status</th>#}
+            <th>Complaint</th>
+            <th>Reply</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+          {% for i in val %}
+          <tr>
+{#            <td>{{ i.Officer.}}</td>#}
+            <td>{{ i.USER.name}}</td>
+            <td>{{ i.date}}</td>
+{#            <td>{{ i.status}}</td>#}
+            <td>{{ i.complaint}}</td>
+            <td>{{ i.reply}}</td>
+            <td>
+{#            <td><span class="badge bg-success">Resolved</span></td>#}
+{#            <td>Nullam convallis turpis...</td>#}
+
+                <a href="/offer_com_reply/{{ i.id }}" class="btn-reply btn-sm">Action</a>
+            </td>
+          </tr>
+           {% endfor %}
+          <!-- Add more rows as needed -->
+      </table>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

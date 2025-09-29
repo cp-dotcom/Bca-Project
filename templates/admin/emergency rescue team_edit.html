@@ -1,0 +1,285 @@
+{#{% extends 'admin/index.html' %}#}
+{#{% block body %}#}
+{#<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">#}
+{#<html xmlns="http://www.w3.org/1999/xhtml">#}
+{#<head>#}
+{#<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />#}
+{#<title>Untitled Document</title>#}
+{#</head>#}
+{##}
+{#<body>#}
+{#<form id="form1" name="form1" method="post" action="/admin_emergency_rescue_team_edit_POST">#}
+{#  <table width="223" height="201" border="1">#}
+{#    <tr>#}
+{#      <td>name</td>#}
+{#      <td><label>#}
+{#        <input type="text" value="{{ data.name }}" name="textfield" />#}
+{#      </label></td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>email</td>#}
+{#      <td><label>#}
+{#        <input type="text" value="{{ data.email }}" name="textfield2" />#}
+{#      </label></td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>phone</td>#}
+{#      <td><label>#}
+{#        <input type="text" value="{{ data.phone }}"name="textfield3" />#}
+{#      </label></td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>place</td>#}
+{#      <td><label>#}
+{#        <input type="text" value="{{ data.place }}" name="textfield4" />#}
+{#      </label></td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>latitude</td>#}
+{#      <td><label>#}
+{#        <input type="text" value="{{ data.latitude }}" name="textfield5" />#}
+{#      </label></td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>longitude</td>#}
+{#      <td><label>#}
+{#        <input type="hidden" value="{{ data.id }}" name="id" />#}
+{#        <input type="text" value="{{ data.longitude }}" name="textfield6" />#}
+{#      </label></td>#}
+{#    </tr>#}
+{##}
+{##}
+{#    <tr>#}
+{#      <td>&nbsp;</td>#}
+{#      <td><label>#}
+{#        <input type="submit" name="Submit" value="add" />#}
+{#      </label></td>#}
+{#    </tr>#}
+{#  </table>#}
+{#</form>#}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+
+
+{#{% extends 'admin/index1.html' %}#}
+{#{% block body %}#}
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#  <meta charset="UTF-8">#}
+{#  <meta name="viewport" content="width=device-width, initial-scale=1.0">#}
+{#  <title>Edit Emergency Rescue Team</title>#}
+{#  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">#}
+{#</head>#}
+{#<body>#}
+{#<div class="container mt-5">#}
+{#  <h2 class="text-center mb-4">Edit Emergency Rescue Team</h2>#}
+{#  <form id="form1" name="form1" method="post" action="/admin_emergency_rescue_team_edit_POST">#}
+{#    {% csrf_token %}#}
+{#    <div class="mb-3">#}
+{#      <label for="name" class="form-label">Name</label>#}
+{#      <input type="text" class="form-control" id="name" value="{{ data.name }}" name="textfield" required>#}
+{#    </div>#}
+{#    <div class="mb-3">#}
+{#      <label for="email" class="form-label">Email</label>#}
+{#      <input type="email" class="form-control" id="email" value="{{ data.email }}" name="textfield2" required>#}
+{#    </div>#}
+{#    <div class="mb-3">#}
+{#      <label for="phone" class="form-label">Phone</label>#}
+{#      <input type="text" class="form-control" id="phone" value="{{ data.phone }}" name="textfield3" required>#}
+{#    </div>#}
+{#    <div class="mb-3">#}
+{#      <label for="place" class="form-label">Place</label>#}
+{#      <input type="text" class="form-control" id="place" value="{{ data.place }}" name="textfield4" required>#}
+{#    </div>#}
+{#    <div class="mb-3">#}
+{#      <label for="latitude" class="form-label">Latitude</label>#}
+{#      <input type="text" class="form-control" id="latitude" value="{{ data.latitude }}" name="textfield5" required>#}
+{#    </div>#}
+{#    <div class="mb-3">#}
+{#      <label for="longitude" class="form-label">Longitude</label>#}
+{#      <input type="hidden" value="{{ data.id }}" name="id">#}
+{#      <input type="text" class="form-control" id="longitude" value="{{ data.longitude }}" name="textfield6" required>#}
+{#    </div>#}
+{#    <div class="text-center">#}
+{#      <button type="submit" class="btn btn-primary">Submit</button>#}
+{#    </div>#}
+{#  </form>#}
+{#</div>#}
+{#<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>#}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+
+
+{% extends 'admin/index1.html' %}
+{% block body %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Emergency Rescue Team</title>
+  <!-- Bootstrap CSS -->
+
+  <style>
+  /* Body styling */
+{#  body {#}
+{#    background: linear-gradient(135deg, #f3f9fd, #ffffff);#}
+{#    font-family: 'Roboto', sans-serif;#}
+{#    color: #333;#}
+{#    margin: 0;#}
+{#    padding: 0;#}
+{#  }#}
+
+  /* Form container styling */
+  .form-container {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .form-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Form heading styling */
+  .form-container h2 {
+    font-size: 28px;
+{#    font-weight: bold;#}
+    color: black;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  /* Label styling */
+  .form-label {
+    font-weight: 600;
+    color: #555;
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  /* Form input styling */
+  .form-control {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    color: #333;
+    background: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-radius: 10px;
+    box-shadow: inset 1px 1px 3px rgba(0, 0, 0, 0.1), inset -1px -1px 3px rgba(255, 255, 255, 0.5);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .form-control:focus {
+    border-color: #209241;
+    box-shadow:#209241;
+    outline: none;
+  }
+
+  /* Button styling */
+  .btn {
+  display: inline-block;
+  font-size: 0.9rem;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 20px;
+  background-color: #85a783; /* Updated button color */
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #85a783; /* Updated button color */
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #209241;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(132, 167, 129, 0.2);
+  color: white;
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Spacing for input groups */
+.row .col-md-6 {
+  margin-bottom: 20px;
+}
+
+
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .form-container {
+      padding: 20px;
+    }
+
+    .form-container h2 {
+      font-size: 1.5rem;
+    }
+
+    .btn-primary {
+      font-size: 0.9rem;
+      padding: 10px;
+    }
+  }
+</style>
+
+</head>
+<body>
+<div class="container">
+  <div class="form-container">
+    <h2 class="text-center mb-4">Edit Emergency Rescue Team</h2>
+    <form id="form1" name="form1" method="post" action="/admin_emergency_rescue_team_edit_POST">
+      {% csrf_token %}
+      <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" pattern="[a-z A-Z]+" class="form-control" id="name" value="{{ data.name }}" name="textfield" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" class="form-control" id="email" value="{{ data.email }}" name="textfield2" required>
+      </div>
+      <div class="mb-3">
+        <label for="phone" class="form-label">Phone</label>
+        <input type="text" pattern="[6789][0-9]{9}" class="form-control" id="phone" value="{{ data.phone }}" name="textfield3" required>
+      </div>
+      <div class="mb-3">
+        <label for="place" class="form-label">Place</label>
+        <input type="text" pattern="[a-z A-Z]+" class="form-control" id="place" value="{{ data.place }}" name="textfield4" required>
+      </div>
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label for="latitude" class="form-label">Latitude</label>
+          <input type="text" pattern="^-?([1-8]?\d(\.\d+)?|90(\.0+)?)$" class="form-control" id="latitude" value="{{ data.latitude }}" name="textfield5" required>
+        </div>
+        <div class="col-md-6 mb-3">
+          <label for="longitude" class="form-label">Longitude</label>
+          <input type="text" pattern="^-?([1-8]?\d(\.\d+)?|90(\.0+)?)$" class="form-control" id="longitude" value="{{ data.longitude }}" name="textfield6" required>
+        </div>
+      </div>
+      <input type="hidden" value="{{ data.id }}" name="id">
+      <div class="text-center">
+        <button type="submit" class="btn btn-primary w-100">Submit</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+</body>
+</html>
+{% endblock %}
